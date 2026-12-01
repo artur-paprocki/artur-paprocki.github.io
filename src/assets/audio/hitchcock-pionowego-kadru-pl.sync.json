@@ -2,686 +2,644 @@
   "version": 1,
   "slug": "hitchcock-pionowego-kadru",
   "lang": "pl",
-  "source": "with-timestamps",
-  "duration": 775.961,
+  "source": "forced-alignment",
+  "duration": 781.2,
   "sentences": [
     {
       "i": 0,
       "block": 0,
-      "start": 0,
-      "end": 4.911,
+      "start": 0.1,
+      "end": 4.86,
       "text": "Ponad dwa miliony Polaków ogląda dziś regularnie pionowe seriale na telefonie."
     },
     {
       "i": 1,
       "block": 0,
-      "start": 5.294,
-      "end": 28.944,
-      "text": "Nie w jakiejś niszowej aplikacji, tylko w ReelShort — w maju 2026 roku 1,9 miliona osób w Polsce spędzało tam średnio pięć i pół godziny miesięcznie, a skalę tę potwierdza badanie oglądalności internetu w Polsce, które prowadzi instytut Polskie Badania Internetu; pisał o tym też Tygodnik Powszechny."
+      "start": 5.82,
+      "end": 26.36,
+      "text": "W ReelShort w maju 2026 roku 1,9 miliona osób w Polsce spędzało tam średnio pięć i pół godziny miesięcznie, a skalę tę potwierdza badanie oglądalności internetu w Polsce, które prowadzi instytut Polskie Badania Internetu; pisał o tym też Tygodnik Powszechny."
     },
     {
       "i": 2,
       "block": 0,
-      "start": 29.269,
-      "end": 33.948,
-      "text": "Poziom tych historii jest, powiedzmy to wprost, żenująco niski."
+      "start": 27.1,
+      "end": 29.88,
+      "text": "Poziom tych historii jest żenująco niski."
     },
     {
       "i": 3,
       "block": 0,
-      "start": 34.273,
-      "end": 44.664,
+      "start": 30.52,
+      "end": 41.34,
       "text": "Te same elementy narracyjne w każdym odcinku: sekretny miliarder, zdrada, zwrot akcji co kilkanaście sekund, żeby nikt nie zdążył kliknąć dalej."
     },
     {
       "i": 4,
       "block": 0,
-      "start": 44.989,
-      "end": 51.037,
+      "start": 41.92,
+      "end": 47.88,
       "text": "Każdy odcinek kończy się hakiem, który przerzuca widza do następnego — i tak w kółko."
     },
     {
       "i": 5,
       "block": 0,
-      "start": 51.316,
-      "end": 60.522,
+      "start": 48.44,
+      "end": 58.38,
       "text": "Polska platforma WoW ma już swoje autorskie produkcje na rynek lokalny, w tym „Krzyżaków\" — adaptację w pełni wygenerowaną przez AI."
     },
     {
       "i": 6,
       "block": 0,
-      "start": 60.905,
-      "end": 74.199,
+      "start": 59.3,
+      "end": 72.56,
       "text": "A w Chinach ta maszyna kręci się już bez większego udziału ludzkiej ręki: według danych DataEye cytowanych przez MIT Technology Review powstaje tam dziś około 470 mikrodram dziennie."
     },
     {
       "i": 7,
       "block": 0,
-      "start": 74.524,
-      "end": 77.113,
-      "text": "Taśma produkcyjna, nie rzemiosło."
+      "start": 73.1,
+      "end": 76.08,
+      "text": "To taśma produkcyjna, a ludzie i tak oglądają."
     },
     {
       "i": 8,
-      "block": 0,
-      "start": 77.438,
-      "end": 79.122,
-      "text": "A jednak ludzie oglądają."
-    },
-    {
-      "i": 9,
-      "block": 0,
-      "start": 79.563,
-      "end": 83.312,
-      "text": "To nie jest nisza, którą można sobie spokojnie obserwować z boku."
-    },
-    {
-      "i": 10,
-      "block": 1,
-      "start": 83.591,
-      "end": 92.089,
+      "block": 2,
+      "start": 76.6,
+      "end": 84.62,
       "text": "I tu robi się ciekawie, bo ten prymitywny format bije streaming dokładnie tam, gdzie powinno boleć najbardziej — w czasie uwagi widza."
     },
     {
+      "i": 9,
+      "block": 2,
+      "start": 85.24,
+      "end": 106.64,
+      "text": "Omdia policzyła, że w czwartym kwartale 2025 roku amerykański użytkownik ReelShort spędzał w aplikacji na telefonie 35,7 minuty dziennie, użytkownik Netflixa — 24,8 minuty, choć Netflix ma tam ponad dziesięć razy więcej użytkowników."
+    },
+    {
+      "i": 10,
+      "block": 2,
+      "start": 107.08,
+      "end": 115.24,
+      "text": "W Polsce, według pomiaru Nielsena, łączna oglądalność ReelShort na komórce sięga już połowy wyniku Netflixa."
+    },
+    {
       "i": 11,
-      "block": 1,
-      "start": 92.333,
-      "end": 107.949,
-      "text": "Omdia policzyła, że w czwartym kwartale 2025 roku użytkownik ReelShort spędzał w aplikacji 35,7 minuty dziennie, użytkownik Netflixa — 24,8 minuty."
-    },
-    {
-      "i": 12,
-      "block": 1,
-      "start": 108.332,
-      "end": 115.309,
-      "text": "Na komórce ReelShort dobija już do połowy wyniku Netflixa, mimo bazy widzów wielokrotnie mniejszej."
-    },
-    {
-      "i": 13,
-      "block": 1,
-      "start": 115.634,
-      "end": 117.48,
+      "block": 2,
+      "start": 115.84,
+      "end": 117.46,
       "text": "Więc problemem nie jest format."
     },
     {
-      "i": 14,
-      "block": 1,
-      "start": 117.759,
-      "end": 128.475,
+      "i": 12,
+      "block": 2,
+      "start": 117.92,
+      "end": 128.6,
       "text": "Problemem jest to, że nikt jeszcze nie zrobił dla wąskiego, pionowego ekranu telefonu tego, co mistrzowie kina zrobili kiedyś dla szerokiego, poziomego płótna sali kinowej."
     },
     {
-      "i": 15,
-      "block": 1,
-      "start": 128.719,
-      "end": 138.367,
+      "i": 13,
+      "block": 2,
+      "start": 129.259,
+      "end": 139.12,
       "text": "Kino miało autorów, którzy z ograniczeń kadru, montażu i czasu zbudowali język — format 9:16 wciąż czeka na kogoś takiego."
     },
     {
-      "i": 16,
-      "block": 1,
-      "start": 138.75,
-      "end": 140.678,
+      "i": 14,
+      "block": 2,
+      "start": 139.74,
+      "end": 141.54,
       "text": "Nie ma jeszcze swojego Hitchcocka."
     },
     {
+      "i": 15,
+      "block": 2,
+      "start": 142.12,
+      "end": 148.88,
+      "text": "Rzemiosło przetrwa format, ale sam format wciąż nie ma nikogo, kto by to rzemiosło do niego dopasował."
+    },
+    {
+      "i": 16,
+      "block": 3,
+      "start": 149.46,
+      "end": 168.34,
+      "text": "W „Zawrocie głowy\" z 1958 roku Hitchcock potrzebował ujęcia, którego kamera jeszcze nie umiała nakręcić: spojrzenia w dół szybu dzwonnicy, po którym widz nie zrozumie wysokości, tylko ją poczuje, tak jak dezorientację i lęk bohatera."
+    },
+    {
       "i": 17,
-      "block": 1,
-      "start": 141.003,
-      "end": 146.854,
-      "text": "Pisałem już, że rzemiosło przetrwa format — ale to była tylko połowa tej myśli."
-    },
-    {
-      "i": 18,
-      "block": 1,
-      "start": 147.237,
-      "end": 153.692,
-      "text": "Druga połowa brzmi tak: sam format wciąż nie ma nikogo, kto by to rzemiosło do niego dopasował."
-    },
-    {
-      "i": 19,
-      "block": 2,
-      "start": 154.134,
-      "end": 172.326,
-      "text": "W „Zawrocie głowy\" z 1958 roku Hitchcock potrzebował ujęcia, którego kamera jeszcze nie umiała nakręcić: spojrzenia w dół szybu dzwonnicy, po którym widz nie zrozumie wysokości, tylko ją poczuje — tak jak dezorientację i lęk bohatera."
-    },
-    {
-      "i": 20,
-      "block": 2,
-      "start": 172.768,
-      "end": 184.807,
+      "block": 3,
+      "start": 169.32,
+      "end": 181.52,
       "text": "Rozwiązanie wymyślił Irmin Roberts, operator drugiej ekipy w wytwórni Paramount: kamera odjeżdża od bohatera, a obiektyw w tym samym czasie dojeżdża, zmieniając ogniskową."
     },
     {
-      "i": 21,
-      "block": 2,
-      "start": 185.318,
-      "end": 192.145,
+      "i": 18,
+      "block": 3,
+      "start": 182.02,
+      "end": 189,
       "text": "Postać zostaje w kadrze dokładnie tej samej wielkości, tylko perspektywa tła rozciąga się i faluje."
     },
     {
-      "i": 22,
-      "block": 2,
-      "start": 192.528,
-      "end": 203.79,
+      "i": 19,
+      "block": 3,
+      "start": 189.68,
+      "end": 201.3,
       "text": "Na pełnowymiarowej dekoracji ujęcie nie wychodziło, więc makietę szybu wieży nakręcono poziomo, na leżąco — brudna robota warsztatowa, nie olśnienie."
     },
     {
-      "i": 23,
-      "block": 2,
-      "start": 204.289,
-      "end": 206.042,
+      "i": 20,
+      "block": 3,
+      "start": 201.86,
+      "end": 203.3,
       "text": "Ograniczenia nie obeszli."
     },
     {
-      "i": 24,
-      "block": 2,
-      "start": 206.483,
-      "end": 208.469,
+      "i": 21,
+      "block": 3,
+      "start": 203.82,
+      "end": 205.62,
       "text": "Zrobili z niego środek wyrazu."
     },
     {
-      "i": 25,
-      "block": 2,
-      "start": 208.794,
-      "end": 212.985,
+      "i": 22,
+      "block": 3,
+      "start": 206.18,
+      "end": 210.48,
       "text": "Dziś nazywa się to efektem Vertigo albo dolly zoomem."
     },
     {
-      "i": 26,
-      "block": 3,
-      "start": 213.496,
-      "end": 216.259,
+      "i": 23,
+      "block": 5,
+      "start": 211.18,
+      "end": 213.62,
       "text": "Dowód na tę pustkę jest wręcz obrazowy."
     },
     {
-      "i": 27,
-      "block": 3,
-      "start": 216.7,
-      "end": 231.119,
+      "i": 24,
+      "block": 5,
+      "start": 214.16,
+      "end": 228.58,
       "text": "Chiński scenarzysta Phoenix Zhu tłumaczył MIT Technology Review, że pisząc pod dzisiejsze modele AI, nie może już napisać w scenariuszu „spojrzał na nią chłodno\" — model tego nie zagra aktorsko."
     },
     {
-      "i": 28,
-      "block": 3,
-      "start": 231.363,
-      "end": 238.666,
+      "i": 25,
+      "block": 5,
+      "start": 229.22,
+      "end": 236.94,
       "text": "Musi napisać wprost, że „z jego oczu wystrzeliły zimne promienie światła\", bo inaczej emocja nie przejdzie przez ekran."
     },
     {
-      "i": 29,
-      "block": 3,
-      "start": 239.049,
-      "end": 250.415,
+      "i": 26,
+      "block": 5,
+      "start": 237.5,
+      "end": 249.92,
       "text": "Ten sam problem dotyczy twarzy: modele gubią tożsamość aktora między ujęciami, więc studia, którym zależy na widzu wracającym na kolejny odcinek, wracają do prawdziwych ludzi na planie."
     },
     {
-      "i": 30,
-      "block": 3,
-      "start": 250.659,
-      "end": 252.029,
+      "i": 27,
+      "block": 5,
+      "start": 250.56,
+      "end": 251.68,
       "text": "Sprzęt jest gotowy."
     },
     {
-      "i": 31,
-      "block": 3,
-      "start": 252.354,
-      "end": 253.91,
+      "i": 28,
+      "block": 5,
+      "start": 252.38,
+      "end": 253.84,
       "text": "Rzemiosła wciąż brakuje."
     },
     {
-      "i": 32,
-      "block": 4,
-      "start": 254.119,
-      "end": 264.057,
-      "text": "Ale ten wzorzec nie pojawia się tu po raz pierwszy — format pogardzany, uznawany za groźny dla młodzieży, który mimo to okazuje się wehikułem czegoś większego."
+      "i": 29,
+      "block": 6,
+      "start": 254.48,
+      "end": 264.9,
+      "text": "Ale ten wzorzec nie pojawia się tu po raz pierwszy: format pogardzany, uznawany za groźny dla młodzieży, który mimo to okazuje się wehikułem czegoś większego."
     },
     {
-      "i": 33,
-      "block": 4,
-      "start": 264.382,
-      "end": 269.479,
+      "i": 30,
+      "block": 6,
+      "start": 265.46,
+      "end": 271.3,
       "text": "Historia się nie powtarza, tylko rymuje, a najwyraźniejszy rym słyszę w komiksie."
     },
     {
-      "i": 34,
-      "block": 5,
-      "start": 270.175,
-      "end": 287.753,
+      "i": 31,
+      "block": 7,
+      "start": 271.92,
+      "end": 290.42,
       "text": "19 kwietnia 1954 roku amerykański psychiatra Fredric Wertham wydał książkę „Seduction of the Innocent\", w której ogłosił komiks „szkodliwą formą literatury popularnej i poważną przyczyną przestępczości nieletnich\"."
     },
     {
-      "i": 35,
-      "block": 5,
-      "start": 288.356,
-      "end": 303.194,
-      "text": "Efekt: przesłuchania w amerykańskim Senacie tego samego roku i Comics Code Authority — branżowa samocenzura, która na dekady wykastrowała medium z czegokolwiek poza grzecznymi przygodami superbohaterów."
+      "i": 32,
+      "block": 7,
+      "start": 291.12,
+      "end": 304.9,
+      "text": "Efekt: przesłuchania w amerykańskim Senacie tego samego roku i Comics Code Authority, branżowa samocenzura, która na dekady wykastrowała medium z czegokolwiek poza grzecznymi przygodami superbohaterów."
     },
     {
-      "i": 36,
-      "block": 5,
-      "start": 303.636,
-      "end": 324.359,
-      "text": "Dopiero pół wieku później Carol Tilley, badaczka z University of Illinois, prześwietliła notatki Werthama i wykazała, że „manipulował, wyolbrzymiał, naciągał i fabrykował dowody\" — zmieniał wiek badanych dzieci, sklejał cytaty, żeby pasowały do tezy założonej z góry."
+      "i": 33,
+      "block": 7,
+      "start": 305.5,
+      "end": 326.68,
+      "text": "Dopiero w 2012 roku, niemal sześćdziesiąt lat później, Carol Tilley, badaczka z University of Illinois, prześwietliła notatki Werthama i wykazała, że „manipulował, wyolbrzymiał, naciągał i fabrykował dowody\": zmieniał wiek badanych dzieci, sklejał cytaty, żeby pasowały do tezy założonej z góry."
     },
     {
-      "i": 37,
-      "block": 5,
-      "start": 324.743,
-      "end": 327.657,
+      "i": 34,
+      "block": 7,
+      "start": 327.24,
+      "end": 329.82,
       "text": "Panika moralna miała pozory nauki."
     },
     {
-      "i": 38,
-      "block": 5,
-      "start": 327.982,
-      "end": 329.921,
+      "i": 35,
+      "block": 7,
+      "start": 330.32,
+      "end": 332.1,
       "text": "Samej nauki w niej zabrakło."
     },
     {
-      "i": 39,
-      "block": 6,
-      "start": 330.164,
-      "end": 339.289,
+      "i": 36,
+      "block": 9,
+      "start": 332.56,
+      "end": 340.4,
       "text": "Pogarda dla nowego medium zawsze przychodzi pierwsza i zawsze się myli — pytanie tylko, ile dekad zajmie, zanim ktoś to sprawdzi."
     },
     {
-      "i": 40,
-      "block": 7,
-      "start": 339.614,
-      "end": 348.067,
+      "i": 37,
+      "block": 10,
+      "start": 341.02,
+      "end": 349.46,
       "text": "A równolegle do tej paniki komiks po cichu robił dokładnie to, czego się po nim najmniej spodziewano: uczył ludzi czytać."
     },
     {
-      "i": 41,
-      "block": 7,
-      "start": 348.577,
-      "end": 357.308,
+      "i": 38,
+      "block": 10,
+      "start": 350.34,
+      "end": 359.16,
       "text": "Szwajcarski nauczyciel Rodolphe Töpffer zaczął rysować swoje historyjki obrazkowe jeszcze w latach 20. XIX wieku."
     },
     {
-      "i": 42,
-      "block": 7,
-      "start": 357.517,
-      "end": 360.21,
+      "i": 39,
+      "block": 10,
+      "start": 359.82,
+      "end": 362.44,
       "text": "Pierwszą z nich, „Histoire de Mr."
     },
     {
-      "i": 43,
-      "block": 7,
-      "start": 360.257,
-      "end": 368.337,
+      "i": 40,
+      "block": 10,
+      "start": 362.9,
+      "end": 370.26,
       "text": "Vieux Bois\", narysował w 1827 roku, a wydał drukiem dziesięć lat później."
     },
     {
-      "i": 44,
-      "block": 7,
-      "start": 368.72,
-      "end": 373.388,
+      "i": 41,
+      "block": 10,
+      "start": 370.78,
+      "end": 375.86,
       "text": "Nazwał je „littérature en estampes\" — literaturą w sztychach."
     },
     {
-      "i": 45,
-      "block": 7,
-      "start": 373.713,
-      "end": 382.025,
+      "i": 42,
+      "block": 10,
+      "start": 376.5,
+      "end": 384.42,
       "text": "Sam pisał, że jego opowieści trafiły do szerokiej publiczności, do ludzi, którzy nigdy nie sięgnęliby po kazanie czy poważną książkę."
     },
     {
+      "i": 43,
+      "block": 10,
+      "start": 384.98,
+      "end": 401.6,
+      "text": "Sto pięćdziesiąt lat później badacze Ujiie i Krashen przebadali grupę chłopców z siódmej klasy i doszli do wniosku prostszego, niż ktokolwiek się spodziewał: dzieci czytające więcej komiksów czytały też więcej książek i czerpały z czytania większą przyjemność. <figure class=\"still-ill natural\"> {% img \"src/assets/stills/hitchcock-komiks-dzieci-985.jpg\", \"Czworo chłopców na drewnianym chodniku, pochylonych nad jednym otwartym komiksem\" %} <figcaption>Mogollon w Nowym Meksyku, czerwiec 1940: dzieci górników nad jednym komiksem."
+    },
+    {
+      "i": 44,
+      "block": 10,
+      "start": 401.6,
+      "end": 401.6,
+      "text": "Fot."
+    },
+    {
+      "i": 45,
+      "block": 10,
+      "start": 401.6,
+      "end": 402.02,
+      "text": "Russell Lee, <a href=\"https://www.loc.gov/pictures/item/2017742662/\">Library of Congress</a> (FSA/OWI), brak znanych ograniczeń.</figcaption> </figure>"
+    },
+    {
       "i": 46,
-      "block": 7,
-      "start": 382.35,
-      "end": 400.659,
-      "text": "Sto pięćdziesiąt lat później badacze Ujiie i Krashen przebadali grupę chłopców z siódmej klasy i doszli do wniosku prostszego, niż ktokolwiek się spodziewał: dzieci czytające więcej komiksów czytały też więcej książek i czerpały z czytania większą przyjemność."
-    },
-    {
-      "i": 47,
-      "block": 7,
-      "start": 401.042,
-      "end": 403.028,
-      "text": "Obrazek nie odciąga od słowa."
-    },
-    {
-      "i": 48,
-      "block": 7,
-      "start": 403.237,
-      "end": 404.514,
-      "text": "Prowadzi do niego."
-    },
-    {
-      "i": 49,
-      "block": 8,
-      "start": 404.839,
-      "end": 408.566,
+      "block": 11,
+      "start": 402.86,
+      "end": 406.2,
       "text": "Komiks miał swój moment w wojnie o masowego czytelnika."
     },
     {
-      "i": 50,
-      "block": 8,
-      "start": 408.844,
-      "end": 425.609,
-      "text": "W 1895 roku Richard F. Outcault narysował dla gazety Pulitzera Żółtego Chłopca; rok później Pulitzer i Hearst pokłócili się o postać — wojna nakładów, która ukuła termin „yellow journalism\"."
+      "i": 47,
+      "block": 11,
+      "start": 406.74,
+      "end": 424.08,
+      "text": "W 1895 roku Richard F. Outcault narysował dla gazety Pulitzera Żółtego Chłopca; rok później Pulitzer i Hearst pokłócili się o postać, wojna nakładów, która ukuła termin „yellow journalism\"."
     },
     {
-      "i": 51,
-      "block": 8,
-      "start": 426.051,
-      "end": 429.975,
+      "i": 48,
+      "block": 11,
+      "start": 424.98,
+      "end": 429.04,
       "text": "Obrazkowa opowieść napędzała najbardziej masowe medium epoki."
     },
     {
-      "i": 52,
-      "block": 8,
-      "start": 430.416,
-      "end": 431.693,
+      "i": 49,
+      "block": 11,
+      "start": 429.68,
+      "end": 430.76,
       "text": "Nikt jej nie chwalił."
     },
     {
-      "i": 53,
-      "block": 8,
-      "start": 432.076,
-      "end": 433.411,
+      "i": 50,
+      "block": 11,
+      "start": 431.28,
+      "end": 432.24,
       "text": "Działała mimo to."
     },
     {
-      "i": 54,
-      "block": 9,
-      "start": 433.737,
-      "end": 437.939,
+      "i": 51,
+      "block": 13,
+      "start": 432.82,
+      "end": 436.92,
       "text": "Komiks pokazuje, że pogardzany format bywa wehikułem czytelnictwa."
     },
     {
-      "i": 55,
-      "block": 9,
-      "start": 438.264,
-      "end": 442.966,
+      "i": 52,
+      "block": 13,
+      "start": 437.7,
+      "end": 442.34,
       "text": "Jest tu jeszcze jeden trop: nie tylko co ludzie czytali, ale i gdzie."
     },
     {
-      "i": 56,
-      "block": 9,
-      "start": 443.408,
-      "end": 449.015,
+      "i": 53,
+      "block": 13,
+      "start": 443.26,
+      "end": 449.02,
       "text": "Zanim mikrodrama zabrała widza do metra, Netflix zabrał go z sali kinowej do salonu."
     },
     {
-      "i": 57,
-      "block": 9,
-      "start": 449.456,
-      "end": 461.217,
+      "i": 54,
+      "block": 13,
+      "start": 449.8,
+      "end": 461.56,
       "text": "Serwis uruchomił strumieniowanie w 2007 roku, a sześć lat później wypuścił „House of Cards\" — cały sezon naraz, co ukuło nawyk oglądania maratonem."
     },
     {
-      "i": 58,
-      "block": 9,
-      "start": 461.542,
-      "end": 466.035,
+      "i": 55,
+      "block": 13,
+      "start": 462.38,
+      "end": 466.88,
       "text": "Ale w salonie, dokąd trafił ten widz, od dekad rządził ktoś inny."
     },
     {
-      "i": 59,
-      "block": 9,
-      "start": 466.314,
-      "end": 477.901,
-      "text": "„Opera mydlana\" wzięła swoją nazwę od sponsorów — radiowe dramaty z lat 30. XX wieku finansowali producenci mydła, nadawane w paśmie dziennym dla gospodyń domowych."
+      "i": 56,
+      "block": 13,
+      "start": 467.56,
+      "end": 479.34,
+      "text": "„Opera mydlana\" wzięła swoją nazwę od sponsorów: radiowe dramaty z lat 30. XX wieku finansowali producenci mydła, nadawane w paśmie dziennym dla gospodyń domowych."
     },
     {
-      "i": 60,
-      "block": 9,
-      "start": 478.075,
-      "end": 486.074,
+      "i": 57,
+      "block": 13,
+      "start": 479.98,
+      "end": 487.62,
       "text": "Pierwszą taką audycją była „Painted Dreams\" Irny Phillips — piętnastominutowy dzienny dramat rodzinny."
     },
     {
-      "i": 61,
-      "block": 9,
-      "start": 486.353,
-      "end": 497.498,
+      "i": 58,
+      "block": 13,
+      "start": 488.24,
+      "end": 500.06,
       "text": "To jest ten pokój, w którym od stu lat rządzą kury domowe — mówię to bez cienia pogardy, bo sam dziś kręcę w tym samym rejestrze emocji, tylko w innym naczyniu."
     },
     {
-      "i": 62,
-      "block": 10,
-      "start": 497.939,
-      "end": 503.524,
+      "i": 59,
+      "block": 15,
+      "start": 501,
+      "end": 506.64,
       "text": "Mikrodrama zabiera widza dalej: z salonu do metra, do telefonu trzymanego pionowo."
     },
     {
-      "i": 63,
-      "block": 10,
-      "start": 503.698,
-      "end": 505.915,
+      "i": 60,
+      "block": 15,
+      "start": 507.2,
+      "end": 509.14,
       "text": "I znów, tylko gdzie indziej."
     },
     {
-      "i": 64,
-      "block": 10,
-      "start": 506.426,
-      "end": 514.541,
+      "i": 61,
+      "block": 15,
+      "start": 510,
+      "end": 517.659,
       "text": "W Japonii manga jest lekturą dojazdów: w godzinach szczytu wagony metra są pełne pracowników korporacji czytających mangę."
     },
     {
-      "i": 65,
-      "block": 10,
-      "start": 514.867,
-      "end": 521.832,
+      "i": 62,
+      "block": 15,
+      "start": 518.36,
+      "end": 525.32,
       "text": "Magazyn Weekly Shōnen Jump sprzedawał w szczycie 6,53 miliona egzemplarzy tygodniowo."
     },
     {
-      "i": 66,
-      "block": 10,
-      "start": 522.216,
-      "end": 539.468,
+      "i": 63,
+      "block": 15,
+      "start": 525.98,
+      "end": 542.86,
       "text": "W latach dwutysięcznych zjawisko powtórzyło się na telefonie: gatunek keitai shōsetsu, powieści pisane i czytane na komórce, wystrzelił tak mocno, że w 2007 roku 5 z 10 bestsellerów w Japonii zaczęło życie na komórce."
     },
     {
-      "i": 67,
-      "block": 10,
-      "start": 539.793,
-      "end": 541.766,
+      "i": 64,
+      "block": 15,
+      "start": 543.46,
+      "end": 545.24,
       "text": "Nikt wtedy nie mówił o tym z dumą."
     },
     {
-      "i": 68,
-      "block": 10,
-      "start": 542.208,
-      "end": 546.271,
+      "i": 65,
+      "block": 15,
+      "start": 545.72,
+      "end": 549.58,
       "text": "Ludzie po prostu czytali, bo mieli tekst pod ręką, kiedy mieli czas."
     },
     {
-      "i": 69,
-      "block": 11,
-      "start": 546.596,
-      "end": 548.721,
+      "i": 66,
+      "block": 17,
+      "start": 550.26,
+      "end": 552.22,
       "text": "Europa dopiero próbuje tego smaku."
     },
     {
-      "i": 70,
-      "block": 11,
-      "start": 548.93,
-      "end": 559.727,
-      "text": "Hiszpańska Atresmedia wypuściła na Atresplayer pionową mikrodramę „Una Novia por Navidad\" — ponad 20 milionów odtworzeń i zamówiona kontynuacja."
+      "i": 67,
+      "block": 17,
+      "start": 552.8,
+      "end": 567.92,
+      "text": "Hiszpańska Atresmedia wypuściła na Atresplayer pionową mikrodramę „Una Novia por Navidad\", ponad 20 milionów odtworzeń, a 25 czerwca 2026 roku premierę miał jej drugi sezon."
     },
     {
-      "i": 71,
-      "block": 11,
-      "start": 560.005,
-      "end": 562.107,
+      "i": 68,
+      "block": 17,
+      "start": 568.52,
+      "end": 570.68,
       "text": "Za wcześnie, żeby mówić o kierunku."
     },
     {
-      "i": 72,
-      "block": 11,
-      "start": 562.316,
-      "end": 564.359,
+      "i": 69,
+      "block": 17,
+      "start": 571.24,
+      "end": 573.04,
       "text": "Ale pytanie już warto sobie zadać."
     },
     {
-      "i": 73,
-      "block": 12,
-      "start": 564.603,
-      "end": 566.379,
+      "i": 70,
+      "block": 18,
+      "start": 573.52,
+      "end": 575.24,
       "text": "Kino miało swoich autorów."
     },
     {
-      "i": 74,
-      "block": 12,
-      "start": 566.762,
-      "end": 568.759,
+      "i": 71,
+      "block": 18,
+      "start": 575.8,
+      "end": 577.52,
       "text": "Salon miał operę mydlaną."
     },
     {
-      "i": 75,
-      "block": 12,
-      "start": 569.084,
-      "end": 574.762,
+      "i": 72,
+      "block": 18,
+      "start": 578,
+      "end": 583.54,
       "text": "Metro czeka na kogoś, kto zrozumie, że obrazek prowadzi do słowa, nie od niego odciąga."
     },
     {
-      "i": 76,
-      "block": 13,
-      "start": 575.203,
-      "end": 587.916,
-      "text": "Że da się to zrobić inaczej, zmysłowo i mądrze, pokazuje „The Butterfly Effect\" Anne Horel — pięciominutowy film produkcji Partizan, Francja, dwa tysiące dwudziesty szósty."
+      "i": 73,
+      "block": 19,
+      "start": 584.14,
+      "end": 612.1,
+      "text": "Że da się to zrobić inaczej, zmysłowo i mądrze, pokazuje „The Butterfly Effect\" Anne Horel, pięciominutowy film produkcji Partizan, Francja, 2026. Autorka mówi wprost, że zbudowała go od początku do końca w AI, a mimo to na ekranie nie ma ani jednej lśniącej plastikowej twarzy, tylko gwasz, kreska, faktura malarska."
     },
     {
-      "i": 77,
-      "block": 13,
-      "start": 588.299,
-      "end": 601.394,
-      "text": "Autorka mówi wprost, że zbudowała go od początku do końca w AI, a mimo to na ekranie nie ma ani jednej lśniącej plastikowej twarzy, tylko gwasz, kreska, faktura malarska."
+      "i": 74,
+      "block": 19,
+      "start": 612.8,
+      "end": 628.36,
+      "text": "Ten wygląd wziął się z własnych modeli, wytrenowanych na analogowych kolażach i na archiwach domeny publicznej: tablicach owadów i roślin Marii Sibylli Merian z 1705 roku, ilustracjach Johna Goulda."
     },
     {
-      "i": 78,
-      "block": 13,
-      "start": 601.836,
-      "end": 617.102,
-      "text": "Ten wygląd wziął się z własnych modeli, wytrenowanych na analogowych kolażach i na archiwach domeny publicznej: tablicach botanicznych Marii Sibylli Merian z tysiąc siedemset piątego roku, ilustracjach Johna Goulda."
-    },
-    {
-      "i": 79,
-      "block": 13,
-      "start": 617.346,
-      "end": 622.466,
+      "i": 75,
+      "block": 19,
+      "start": 628.96,
+      "end": 634.46,
       "text": "To europejski bestiariusz i zielnik, rodowód komiksu europejskiego."
     },
     {
-      "i": 80,
-      "block": 13,
-      "start": 622.745,
-      "end": 637.768,
+      "i": 76,
+      "block": 19,
+      "start": 635.1,
+      "end": 651.48,
       "text": "Le Lombard, wydawnictwo, od którego zaczął się magazyn „Tintin\", odrzuca AI w komiksie całkowicie, bo „ta sztuka jest generowana przez kradzież artystom\" — Horel odpowiada warsztatem, trenując na sobie i na tym, co publiczne."
     },
     {
-      "i": 81,
-      "block": 13,
-      "start": 638.093,
-      "end": 642.377,
+      "i": 77,
+      "block": 19,
+      "start": 652.12,
+      "end": 656.26,
       "text": "Nawet dźwięk nagrała ustami, potem przepuściła przez przetwornik."
     },
     {
-      "i": 82,
-      "block": 13,
-      "start": 642.655,
-      "end": 650.62,
+      "i": 78,
+      "block": 19,
+      "start": 656.86,
+      "end": 665.5,
       "text": "Kadr, który zostaje w pamięci, to czarny kot zwinięty z białym kociakiem wśród główek czosnku i malowanych kropli deszczu."
     },
     {
-      "i": 83,
-      "block": 14,
-      "start": 650.863,
-      "end": 662.427,
-      "text": "Veles, firma, którą prowadzę, produkuje dziś mikrodramy — z prawdziwymi aktorami, nie samą taśmą AI — mówię to otwarcie, bo to już nie tajemnica."
+      "i": 79,
+      "block": 21,
+      "start": 666.18,
+      "end": 676.5,
+      "text": "Veles, firma, którą prowadzę, produkuje dziś mikrodramy (z prawdziwymi aktorami, nie samą taśmą AI) — mówię to otwarcie, bo to już nie tajemnica."
     },
     {
-      "i": 84,
-      "block": 14,
-      "start": 662.752,
-      "end": 674.688,
+      "i": 80,
+      "block": 21,
+      "start": 677.14,
+      "end": 688.1,
       "text": "Veles Productions, dysponując Story Roomem i wykorzystując technologie XR oraz AI, jest w stanie produkować zarówno ilustrowane komiksy animowane, jak i dramaty."
     },
     {
-      "i": 85,
-      "block": 14,
-      "start": 675.071,
-      "end": 682.571,
+      "i": 81,
+      "block": 21,
+      "start": 688.6,
+      "end": 696.18,
       "text": "Widzę z bliska, jak niski bywa dzisiejszy poziom tego formatu, i widzę też, jak bardzo widzowie mimo to za nim tęsknią."
     },
     {
-      "i": 86,
-      "block": 14,
-      "start": 682.896,
-      "end": 686.75,
-      "text": "To dwa fakty naraz, nie jeden zaprzeczający drugiemu."
+      "i": 82,
+      "block": 21,
+      "start": 696.76,
+      "end": 708.2,
+      "text": "Najbardziej ciekawi mnie rodowód komiksowy: obrazkowa opowieść, która trafiała do ludzi tam, gdzie akurat byli, i prowadziła ich z powrotem do lektury, zamiast ich od niej odciągać."
     },
     {
-      "i": 87,
-      "block": 15,
-      "start": 687.261,
-      "end": 693.461,
-      "text": "Rodowód, który najbardziej mnie w tym wszystkim ciekawi, to nie kino i nie opera mydlana."
-    },
-    {
-      "i": 88,
-      "block": 15,
-      "start": 693.67,
-      "end": 703.33,
-      "text": "To komiks — obrazkowa opowieść, która trafiała do ludzi tam, gdzie akurat byli, i prowadziła ich z powrotem do lektury, zamiast ich od niej odciągać."
-    },
-    {
-      "i": 89,
-      "block": 15,
-      "start": 703.608,
-      "end": 712.246,
+      "i": 83,
+      "block": 21,
+      "start": 708.82,
+      "end": 717.16,
       "text": "Pytanie, które sobie zadaję, patrząc na europejski rynek dopiero raczkujący w tym formacie, brzmi: czym się stanie u nas mikrodrama."
     },
     {
-      "i": 90,
-      "block": 15,
-      "start": 712.455,
-      "end": 718.736,
+      "i": 84,
+      "block": 21,
+      "start": 717.7,
+      "end": 723.28,
       "text": "Kolejną operą mydlaną w pionie, kalką telenoweli przeniesioną z salonu do kieszeni?"
     },
     {
-      "i": 91,
-      "block": 15,
-      "start": 719.061,
-      "end": 727.165,
+      "i": 85,
+      "block": 21,
+      "start": 723.94,
+      "end": 733.06,
       "text": "Czy raczej renesansem animowanego komiksu — obrazkową opowieścią dla kogoś, kto ma przed sobą dwadzieścia minut w metrze i nic więcej."
     },
     {
-      "i": 92,
-      "block": 15,
-      "start": 727.606,
-      "end": 728.802,
+      "i": 86,
+      "block": 21,
+      "start": 733.76,
+      "end": 734.74,
       "text": "Nie znam odpowiedzi."
     },
     {
-      "i": 93,
-      "block": 15,
-      "start": 729.127,
-      "end": 745.265,
+      "i": 87,
+      "block": 21,
+      "start": 735.46,
+      "end": 751.76,
       "text": "Dziś europejski pion zajmują niemal wyłącznie fotorealistyczne romanse i dreszczowce, a ręki rysunkowej, tej samej, z której wyrósł komiks europejski, jeszcze w nim nie widziałem — może dlatego, że te dwa światy po prostu jeszcze się nie spotkały."
     },
     {
-      "i": 94,
-      "block": 15,
-      "start": 745.648,
-      "end": 756.305,
-      "text": "Ale być może to właśnie Veles Productions stanie się Hitchcockiem pionowego formatu — nie dlatego, że już nim jest, tylko dlatego, że ktoś kiedyś musi spróbować pierwszy."
+      "i": 88,
+      "block": 21,
+      "start": 752.36,
+      "end": 760.5,
+      "text": "Ale być może to właśnie Veles Productions stanie się Hitchcockiem pionowego formatu, bo ktoś kiedyś musi spróbować pierwszy."
     },
     {
-      "i": 95,
-      "block": 15,
-      "start": 756.688,
-      "end": 768.124,
-      "text": "Ktoś musi wymyślić dla pionowego kadru ujęcie, którego jeszcze nie ma — tak jak w 1958 roku trzeba było wymyślić tamto, w szybie dzwonnicy."
+      "i": 89,
+      "block": 21,
+      "start": 761.06,
+      "end": 772.26,
+      "text": "Ktoś musi wymyślić dla pionowego kadru ujęcie, którego jeszcze nie ma, tak jak w 1958 roku trzeba było wymyślić tamto, w szybie dzwonnicy."
     },
     {
-      "i": 96,
-      "block": 15,
-      "start": 768.507,
-      "end": 775.961,
+      "i": 90,
+      "block": 21,
+      "start": 772.86,
+      "end": 781.2,
       "text": "Jeśli sam szukasz w tym formacie gramatyki, a nie tylko haka na następny odcinek, mam wrażenie, że mielibyśmy o czym rozmawiać."
     }
   ]

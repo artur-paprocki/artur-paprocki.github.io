@@ -3,202 +3,188 @@
   "slug": "dlaczego-pisze",
   "lang": "pl",
   "source": "forced-alignment",
-  "duration": 234.859,
+  "duration": 235.78,
   "sentences": [
     {
       "i": 0,
       "block": 0,
-      "start": 0.08,
-      "end": 17.14,
+      "start": 0.1,
+      "end": 17.54,
       "text": "Kilka miesięcy temu obserwowałem w studiu moment, w którym coś, co jeszcze niedawno wymagałoby całego zespołu i tygodni pracy, zaczęło dziać się w ułamku tego czasu — dzięki agentowi AI, który wszedł w miejsce części naszej dotychczasowej roboty."
     },
     {
       "i": 1,
       "block": 0,
-      "start": 17.72,
-      "end": 19.46,
-      "text": "I właśnie to mnie zatrzymało."
+      "start": 18.12,
+      "end": 22.02,
+      "text": "I właśnie to mnie zatrzymało: tempo, w jakim się pojawił."
     },
     {
       "i": 2,
       "block": 0,
-      "start": 20.1,
-      "end": 22.89,
-      "text": "Nie sam efekt, tylko tempo, w jakim się pojawił."
+      "start": 22.66,
+      "end": 26.8,
+      "text": "Rok wcześniej ta sama rozmowa kończyłaby się na „może kiedyś\"."
     },
     {
       "i": 3,
       "block": 0,
-      "start": 23.6,
-      "end": 27.92,
-      "text": "Rok wcześniej ta sama rozmowa kończyłaby się na „może kiedyś\"."
+      "start": 27.44,
+      "end": 30.24,
+      "text": "Dziś kończy się na „spróbujmy w tym tygodniu\"."
     },
     {
       "i": 4,
-      "block": 0,
-      "start": 28.68,
-      "end": 31.76,
-      "text": "Dziś kończy się na „spróbujmy w tym tygodniu\"."
+      "block": 1,
+      "start": 30.92,
+      "end": 34.72,
+      "text": "Prowadzę Veles Productions od 2022 roku."
     },
     {
       "i": 5,
       "block": 1,
-      "start": 32.48,
-      "end": 36.48,
-      "text": "Prowadzę Veles Productions od 2022 roku."
+      "start": 35.22,
+      "end": 52.18,
+      "text": "Zaczynaliśmy od wirtualnej produkcji (ścian LED, przechwytywania ruchu, renderowania w czasie rzeczywistym w Unreal Engine), rzeczy, które jeszcze niedawno wymagały całych zespołów specjalistów i budżetów, na jakie mogły sobie pozwolić tylko duże produkcje."
     },
     {
       "i": 6,
       "block": 1,
-      "start": 37.14,
-      "end": 53.66,
-      "text": "Zaczynaliśmy od wirtualnej produkcji — ścian LED, przechwytywania ruchu, renderowania w czasie rzeczywistym w Unreal Engine — rzeczy, które jeszcze niedawno wymagały całych zespołów specjalistów i budżetów, na jakie mogły sobie pozwolić tylko duże produkcje."
+      "start": 52.88,
+      "end": 60.98,
+      "text": "Dziś ten sam zestaw umiejętności spotyka się z agentami AI, robotyką i narzędziami, które kilka lat temu nie istniały."
     },
     {
       "i": 7,
       "block": 1,
-      "start": 54.18,
-      "end": 62.14,
-      "text": "Dziś ten sam zestaw umiejętności spotyka się z agentami AI, robotyką i narzędziami, które kilka lat temu nie istniały."
+      "start": 61.7,
+      "end": 71.18,
+      "text": "Branża zmieniła się w tym, co jest w niej możliwe, i to w tempie, którego nie ogarnie rozmowa przy kawie, a jeszcze trudniej opisać go jednym postem na LinkedInie."
     },
     {
       "i": 8,
-      "block": 1,
-      "start": 62.8,
-      "end": 64.56,
-      "text": "Nie zmieniliśmy branży."
+      "block": 2,
+      "start": 71.94,
+      "end": 72.86,
+      "text": "Stąd ten blog."
     },
     {
       "i": 9,
-      "block": 1,
-      "start": 64.68,
-      "end": 73.42,
-      "text": "Zmieniło się to, co jest w niej możliwe — i to w tempie, które trudno ogarnąć rozmową przy kawie, a jeszcze trudniej opisać jednym postem na LinkedInie."
+      "block": 2,
+      "start": 73.52,
+      "end": 80.98,
+      "text": "Zakładam go, bo pisanie jest dla mnie sposobem myślenia, nie tylko sposobem komunikowania czegoś, co już wiem."
     },
     {
       "i": 10,
       "block": 2,
-      "start": 74.02,
-      "end": 75.56,
-      "text": "Stąd ten blog."
-    },
-    {
-      "i": 11,
-      "block": 2,
-      "start": 75.62,
-      "end": 82.34,
-      "text": "Zakładam go, bo pisanie jest dla mnie sposobem myślenia, nie tylko sposobem komunikowania czegoś, co już wiem."
-    },
-    {
-      "i": 12,
-      "block": 2,
-      "start": 83.08,
-      "end": 94.7,
+      "start": 81.64,
+      "end": 94.54,
       "text": "Kiedy siadam, żeby opisać problem, z którym zmagał się mój zespół, albo decyzję, którą podjęliśmy wbrew własnym założeniom sprzed pół roku — dopiero wtedy widzę, co naprawdę myślę."
     },
     {
-      "i": 13,
+      "i": 11,
       "block": 3,
-      "start": 95.46,
-      "end": 110.56,
-      "text": "Przyszłość kreatywności buduje się teraz, i buduje się w praktyce — w studiach, które łączą film, animację i technologię w jednym warsztacie, a nie w abstrakcyjnych przewidywaniach o tym, co nastąpi za dekadę."
+      "start": 95.2,
+      "end": 108.66,
+      "text": "Przyszłość kreatywności buduje się teraz, w praktyce: w studiach, które łączą film, animację i technologię w jednym warsztacie, a nie w abstrakcyjnych przewidywaniach o tym, co nastąpi za dekadę."
     },
     {
-      "i": 14,
+      "i": 12,
       "block": 4,
-      "start": 110.6,
-      "end": 118.58,
+      "start": 109.26,
+      "end": 116.24,
       "text": "Piszę, żeby myśleć głośno o tym, czego uczę się każdego dnia, prowadząc firmę, która stoi dokładnie na tym przecięciu."
     },
     {
-      "i": 15,
+      "i": 13,
       "block": 4,
-      "start": 119.16,
-      "end": 126.98,
+      "start": 116.96,
+      "end": 124.16,
       "text": "I piszę, żeby zaprosić do tej rozmowy tych, którzy stoją obok mnie albo dopiero się do tego miejsca zbliżają."
+    },
+    {
+      "i": 14,
+      "block": 5,
+      "start": 124.88,
+      "end": 130.979,
+      "text": "Nie znajdziecie tu prognoz w stylu „za pięć lat wszystko będzie inne\" bez pokrycia w konkretach."
+    },
+    {
+      "i": 15,
+      "block": 5,
+      "start": 131.68,
+      "end": 156.5,
+      "text": "Wolę pisać o tym, co faktycznie widzę z bliska: jak zmienia się praca zespołu produkcyjnego, kiedy część zadań przejmuje agent AI; gdzie kreatywność zyskuje na sile dzięki nowym narzędziom, a gdzie traci coś, czego jeszcze nie umiemy nazwać; jak wygląda budowanie firmy technologicznej w Polsce, która chce grać w tej samej lidze co studia z Zachodu i Doliny Krzemowej."
     },
     {
       "i": 16,
       "block": 5,
-      "start": 127.04,
-      "end": 133.44,
-      "text": "Nie znajdziecie tu prognoz w stylu „za pięć lat wszystko będzie inne\" bez pokrycia w konkretach."
+      "start": 157.14,
+      "end": 161.52,
+      "text": "To nie będzie blog o motywacji ani seria porad w dziesięciu punktach."
     },
     {
       "i": 17,
       "block": 5,
-      "start": 134.1,
-      "end": 158.6,
-      "text": "Wolę pisać o tym, co faktycznie widzę z bliska: jak zmienia się praca zespołu produkcyjnego, kiedy część zadań przejmuje agent AI; gdzie kreatywność zyskuje na sile dzięki nowym narzędziom, a gdzie traci coś, czego jeszcze nie umiemy nazwać; jak wygląda budowanie firmy technologicznej w Polsce, która chce grać w tej samej lidze co studia z Zachodu i Doliny Krzemowej."
+      "start": 162.1,
+      "end": 172.06,
+      "text": "To będą eseje — czasem dłuższe, czasem krótsze, ale zawsze pisane z pozycji kogoś, kto akurat tego dnia miał ręce ubrudzone tym samym problemem, o którym pisze."
     },
     {
       "i": 18,
-      "block": 5,
-      "start": 159.04,
-      "end": 163.18,
-      "text": "To nie będzie blog o motywacji ani seria porad w dziesięciu punktach."
+      "block": 6,
+      "start": 172.68,
+      "end": 185.9,
+      "text": "Rytm będzie regularny: nowy esej co dwa tygodnie, po polsku i po angielsku, zawsze ilustrowany, bo obraz mówi czasem więcej niż akapit, a ja lubię myśleć też wizualnie."
     },
     {
       "i": 19,
-      "block": 5,
-      "start": 163.66,
-      "end": 174.02,
-      "text": "To będą eseje — czasem dłuższe, czasem krótsze, ale zawsze pisane z pozycji kogoś, kto akurat tego dnia miał ręce ubrudzone tym samym problemem, o którym pisze."
+      "block": 6,
+      "start": 186.44,
+      "end": 191.12,
+      "text": "Jeśli wolicie słuchać, przy każdym eseju znajdziecie też wersję audio."
     },
     {
       "i": 20,
       "block": 6,
-      "start": 174.66,
-      "end": 187,
-      "text": "Rytm będzie regularny: nowy esej co dwa tygodnie, po polsku i po angielsku, zawsze ilustrowany — bo obraz mówi czasem więcej niż akapit, a ja lubię myśleć też wizualnie."
+      "start": 191.68,
+      "end": 195.9,
+      "text": "Nie obiecuję tez, które rozejdą się po sieci, ani prostych odpowiedzi."
     },
     {
       "i": 21,
       "block": 6,
-      "start": 187.76,
-      "end": 192.66,
-      "text": "Jeśli wolicie słuchać, przy każdym eseju znajdziecie też wersję audio."
+      "start": 196.56,
+      "end": 202.74,
+      "text": "Obiecuję szczerość co do tego, czego nie wiem, i konkret co do tego, czego się nauczyłem."
     },
     {
       "i": 22,
-      "block": 6,
-      "start": 192.7,
-      "end": 195.94,
-      "text": "Nie obiecuję viralowych tez ani prostych odpowiedzi."
+      "block": 7,
+      "start": 203.66,
+      "end": 214,
+      "text": "Zaczynam ten blog trochę z obawą, bo pisanie publiczne zobowiązuje inaczej niż rozmowa w zespole — nie da się cofnąć zdania, tak jak cofa się polecenie w terminalu."
     },
     {
       "i": 23,
-      "block": 6,
-      "start": 195.98,
-      "end": 201.14,
-      "text": "Obiecuję szczerość co do tego, czego nie wiem, i konkret co do tego, czego się nauczyłem."
+      "block": 7,
+      "start": 214.48,
+      "end": 219.32,
+      "text": "Ale to chyba dobry powód, żeby zacząć właśnie teraz, kiedy sam uczę się najwięcej."
     },
     {
       "i": 24,
       "block": 7,
-      "start": 201.72,
-      "end": 211.84,
-      "text": "Zaczynam ten blog trochę z obawą, bo pisanie publiczne zobowiązuje inaczej niż rozmowa w zespole — nie da się cofnąć zdania, tak jak cofa się polecenie w terminalu."
+      "start": 219.82,
+      "end": 228.5,
+      "text": "Jeśli zajmujecie się podobnymi rzeczami (kreatywnością, technologią, budowaniem czegoś na styku tych dwóch światów), zapraszam do środka."
     },
     {
       "i": 25,
       "block": 7,
-      "start": 212.52,
-      "end": 218.94,
-      "text": "Ale to chyba dobry powód, żeby zacząć właśnie teraz, kiedy sam uczę się najwięcej."
-    },
-    {
-      "i": 26,
-      "block": 7,
-      "start": 219,
-      "end": 227.98,
-      "text": "Jeśli zajmujecie się podobnymi rzeczami — kreatywnością, technologią, budowaniem czegoś na styku tych dwóch światów — zapraszam do środka."
-    },
-    {
-      "i": 27,
-      "block": 7,
-      "start": 228.62,
-      "end": 234.859,
+      "start": 229.14,
+      "end": 235.78,
       "text": "Będę pisał tak, jakbym tłumaczył komuś, kogo szanuję, dokładnie to, co sam próbuję zrozumieć."
     }
   ]
