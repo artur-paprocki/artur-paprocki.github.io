@@ -67,6 +67,9 @@ export default function (eleventyConfig) {
   // Propozycje stron dla Ostrowski Arms: gotowe pliki HTML, bez szablonów.
   eleventyConfig.ignores.add("src/ostrowski-arms/**");
   eleventyConfig.addPassthroughCopy("src/ostrowski-arms");
+  // Koncepcja strony newslettera Kobiety Historii: gotowy plik HTML, noindex.
+  eleventyConfig.ignores.add("src/kobiety-historii/**");
+  eleventyConfig.addPassthroughCopy("src/kobiety-historii");
   // Klucz IndexNow (lib/indexnow.mjs): plik musi leżeć w korzeniu domeny.
   // Weryfikacja Google Search Console (prefiks https://arturpaprocki.com/).
   eleventyConfig.ignores.add("src/googlebf8fa0a14dc958df.html");
