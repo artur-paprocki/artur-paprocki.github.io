@@ -1,0 +1,842 @@
+{
+  "version": 1,
+  "slug": "kto-uczy-roboty",
+  "lang": "pl",
+  "source": "forced-alignment",
+  "duration": 744.4,
+  "sentences": [
+    {
+      "i": 0,
+      "block": 0,
+      "start": 0.1,
+      "end": 13.86,
+      "text": "Zapamiętałem jedną myśl Janusza Kaniewskiego, polskiego projektanta samochodów, który współprojektował Ferrari California i 458 Italię i zostawił książkę „Design."
+    },
+    {
+      "i": 1,
+      "block": 0,
+      "start": 14.34,
+      "end": 17.2,
+      "text": "Wykłady i rozmowy o projektowaniu przyszłości”."
+    },
+    {
+      "i": 2,
+      "block": 0,
+      "start": 17.86,
+      "end": 27.1,
+      "text": "Podaję ją tak, jak ją pamiętam, nie jako cytat: jeśli chcesz stworzyć ludziom produkty lub usługi, wyobraź sobie świat, w którym będą żyli."
+    },
+    {
+      "i": 3,
+      "block": 0,
+      "start": 27.98,
+      "end": 35.16,
+      "text": "Został mi w głowie jego przykład z Ferrari: status będą pokazywać same kluczyki do niego, a nie posiadanie auta."
+    },
+    {
+      "i": 4,
+      "block": 0,
+      "start": 35.96,
+      "end": 45.68,
+      "text": "Chodzi o to, że status przestanie wynikać z posiadania rzeczy, a kto chce projektować dla takiego świata, musi go sobie najpierw wyobrazić."
+    },
+    {
+      "i": 5,
+      "block": 1,
+      "start": 46.48,
+      "end": 56.2,
+      "text": "Prowadzę Veles Productions, warszawską firmę produkcji kreatywnej: film, telewizja, wirtualna produkcja, przechwytywanie ruchu."
+    },
+    {
+      "i": 6,
+      "block": 1,
+      "start": 56.92,
+      "end": 58.68,
+      "text": "Sam musiałem zrobić podobny krok."
+    },
+    {
+      "i": 7,
+      "block": 1,
+      "start": 59.24,
+      "end": 69.22,
+      "text": "Trzeba było wyobrazić sobie świat bez produktów i usług, które dziś widzimy, na przykład bez produkcji filmowej w dzisiejszej postaci, czyli tej, którą sam robię."
+    },
+    {
+      "i": 8,
+      "block": 2,
+      "start": 69.92,
+      "end": 73.2,
+      "text": "Rok 2022 i Veles Systems"
+    },
+    {
+      "i": 9,
+      "block": 3,
+      "start": 73.72,
+      "end": 79.92,
+      "text": "Pierwszą rozmowę z ChatGPT 3.5 w 2022 roku nazywam grą w szachy w głowie."
+    },
+    {
+      "i": 10,
+      "block": 3,
+      "start": 80.6,
+      "end": 91.58,
+      "text": "Oceniać grę po jednym ruchu to zły pomysł: kto widzi pięć ruchów do przodu, widzi, że zmienia się cała domena, a ruch przegrywający dziś może wygrać w przyszłości."
+    },
+    {
+      "i": 11,
+      "block": 3,
+      "start": 92.32,
+      "end": 96.18,
+      "text": "Dziś takim ruchem wydaje mi się rezygnacja z części własnej pracy."
+    },
+    {
+      "i": 12,
+      "block": 4,
+      "start": 96.86,
+      "end": 103.28,
+      "text": "Zrozumiałem wtedy, że bardzo trudno będzie ustalić, jakich kompetencji ludzie będą potrzebować za kilka lat."
+    },
+    {
+      "i": 13,
+      "block": 4,
+      "start": 104.12,
+      "end": 108.92,
+      "text": "Tak to widzę: kompetencje oparte na wiedzy odchodzą na dalszy plan."
+    },
+    {
+      "i": 14,
+      "block": 4,
+      "start": 109.5,
+      "end": 116.54,
+      "text": "Na pierwszy plan wychodzą odwaga i myślenie o przyszłości, czyli umiejętność wyobrażania sobie przyszłości."
+    },
+    {
+      "i": 15,
+      "block": 4,
+      "start": 117.3,
+      "end": 125.5,
+      "text": "Tak powstało Veles Systems, moja druga firma: dane ruchu dla maszyn, automatyzacja produkcji opowieści i roboty."
+    },
+    {
+      "i": 16,
+      "block": 5,
+      "start": 126.26,
+      "end": 128.1,
+      "text": "Zespół z antypodów kompetencji"
+    },
+    {
+      "i": 17,
+      "block": 6,
+      "start": 128.16,
+      "end": 130.979,
+      "text": "W Telewizji Polskiej byłem szefem studia grafiki."
+    },
+    {
+      "i": 18,
+      "block": 6,
+      "start": 131.66,
+      "end": 142.08,
+      "text": "Z własnej chęci wziąłem się też za projekty wdrożeń grafiki czasu rzeczywistego w systemie Vizrt, czyli takiej grafiki, którą komputer rysuje na bieżąco, w trakcie programu."
+    },
+    {
+      "i": 19,
+      "block": 7,
+      "start": 142.7,
+      "end": 157.18,
+      "text": "Najwięcej frajdy dawało mi jednak budowanie miejsca pracy, w którym graficy, informatycy i inżynierowie, ludzie z antypodów kompetencji i bardzo różni także sposobem bycia, stają się jedną całością."
+    },
+    {
+      "i": 20,
+      "block": 7,
+      "start": 157.76,
+      "end": 160.14,
+      "text": "Trzeba było ich nauczyć, żeby się dogadali."
+    },
+    {
+      "i": 21,
+      "block": 8,
+      "start": 160.74,
+      "end": 163.68,
+      "text": "Dziś do tego stołu dochodzą nowi członkowie zespołu."
+    },
+    {
+      "i": 22,
+      "block": 8,
+      "start": 164.36,
+      "end": 172.1,
+      "text": "Najpierw agenci, czyli programy, którym można zlecić całe zadanie, a teraz także maszyny, które ruszają się w prawdziwym świecie."
+    },
+    {
+      "i": 23,
+      "block": 8,
+      "start": 172.74,
+      "end": 180.18,
+      "text": "Organizowanie ich pracy i uczenie ich jest tą samą robotą, którą znam od lat, tylko z nowym rodzajem kolegów przy stole."
+    },
+    {
+      "i": 24,
+      "block": 8,
+      "start": 180.88,
+      "end": 186.7,
+      "text": "Z ludźmi i z maszynami zaczyna się tak samo: trzeba ustalić wspólny język i podział pracy."
+    },
+    {
+      "i": 25,
+      "block": 9,
+      "start": 187.4,
+      "end": 189.48,
+      "text": "Grafik, którego miejsce zajął program"
+    },
+    {
+      "i": 26,
+      "block": 10,
+      "start": 189.54,
+      "end": 202,
+      "text": "W raporcie zarządczym z 2023 roku stoi zdanie: zwolniliśmy grafika concept art, czyli osobę rysującą wstępne koncepcje, a zatrudniliśmy Midjourney."
+    },
+    {
+      "i": 27,
+      "block": 10,
+      "start": 202.7,
+      "end": 204.58,
+      "text": "Dyrekcję artystyczną przejąłem ja."
+    },
+    {
+      "i": 28,
+      "block": 11,
+      "start": 205.28,
+      "end": 209.98,
+      "text": "Rozumiem grafików cyfrowych, którzy mówią, że Midjourney kradnie im talent."
+    },
+    {
+      "i": 29,
+      "block": 11,
+      "start": 210.48,
+      "end": 223.1,
+      "text": "Z drugiej strony słyszałem od dyrektorów artystycznych w studiach gier, że liczba ilustracji, którą dyrektor zrobi sam przy projekcie, jest wielokrotnie większa, i to bez użerania się z ludzkim ego."
+    },
+    {
+      "i": 30,
+      "block": 11,
+      "start": 223.8,
+      "end": 227.12,
+      "text": "Brzmi to kontrowersyjnie, ale tak mi to opowiadano."
+    },
+    {
+      "i": 31,
+      "block": 11,
+      "start": 227.74,
+      "end": 232.6,
+      "text": "Moim zdaniem technologia nieuchronnie wyprze samo wykonanie, czyli rysowanie."
+    },
+    {
+      "i": 32,
+      "block": 12,
+      "start": 233.32,
+      "end": 237.88,
+      "text": "Maszyny uczyły się więc najpierw na pracach ludzi, których zajęcie potem przejęły."
+    },
+    {
+      "i": 33,
+      "block": 12,
+      "start": 238.58,
+      "end": 245.08,
+      "text": "Założyciel Midjourney przyznał w 2022 roku, że firma nie pytała artystów o zgodę."
+    },
+    {
+      "i": 34,
+      "block": 12,
+      "start": 245.94,
+      "end": 256.519,
+      "text": "W 2023 roku chińscy ilustratorzy gier opowiadali dziennikarzom, że studia zwalniają ich między innymi dlatego, że obrazy robi program."
+    },
+    {
+      "i": 35,
+      "block": 12,
+      "start": 257.14,
+      "end": 260.82,
+      "text": "Napisałem o tym w eseju z 2024 roku."
+    },
+    {
+      "i": 36,
+      "block": 13,
+      "start": 261.279,
+      "end": 265.7,
+      "text": "Liczba to moja ocena z 2024 roku, nie pomiar."
+    },
+    {
+      "i": 37,
+      "block": 14,
+      "start": 266.48,
+      "end": 271.72,
+      "text": "To, że program przejął czynność, nie rozstrzyga, co zrobi człowiek, który ją wykonywał."
+    },
+    {
+      "i": 38,
+      "block": 14,
+      "start": 272.26,
+      "end": 273.04,
+      "text": "To jego wybór."
+    },
+    {
+      "i": 39,
+      "block": 15,
+      "start": 273.74,
+      "end": 277.08,
+      "text": "Ramię, które wykonało zadanie po swojemu"
+    },
+    {
+      "i": 40,
+      "block": 16,
+      "start": 278.12,
+      "end": 285.04,
+      "text": "W świecie fizycznym zdarzyło się nam coś podobnego: maszyna przejęła wykonanie, a my przeszliśmy do uczenia."
+    },
+    {
+      "i": 41,
+      "block": 16,
+      "start": 285.72,
+      "end": 294.34,
+      "text": "Nie był to duży robot przemysłowy, tylko bardzo uproszczone ramię z prostym łańcuchem kinematycznym, wydrukowane na zwykłej drukarce 3D."
+    },
+    {
+      "i": 42,
+      "block": 16,
+      "start": 295.08,
+      "end": 299.36,
+      "text": "Zaczęliśmy je uczyć i zaskoczyło nas, jak szybko się poprawia."
+    },
+    {
+      "i": 43,
+      "block": 17,
+      "start": 300.14,
+      "end": 308.18,
+      "text": "Najpierw był zwykły poradnik NVIDII, producenta chipów, a na końcu nauka z obserwacji człowieka przez kamerę."
+    },
+    {
+      "i": 44,
+      "block": 17,
+      "start": 308.88,
+      "end": 312.54,
+      "text": "Rysowania uczył je inny model językowy, nie człowiek."
+    },
+    {
+      "i": 45,
+      "block": 17,
+      "start": 313.1,
+      "end": 316.04,
+      "text": "My zadawaliśmy mu zadania i ocenialiśmy wynik."
+    },
+    {
+      "i": 46,
+      "block": 18,
+      "start": 316.78,
+      "end": 326.04,
+      "text": "Tak jak duży model językowy odpowiada płynnie, a nie skokowo jak „tak” albo „nie”, tak ruch ramienia stał się ciągły i ludzki."
+    },
+    {
+      "i": 47,
+      "block": 18,
+      "start": 326.84,
+      "end": 328.98,
+      "text": "Najmocniejszy moment przyszedł potem."
+    },
+    {
+      "i": 48,
+      "block": 18,
+      "start": 329.56,
+      "end": 332.6,
+      "text": "Ramię dostało zadanie: zrobić ruch."
+    },
+    {
+      "i": 49,
+      "block": 18,
+      "start": 333.2,
+      "end": 337.16,
+      "text": "Wykonało je po swojemu, w sposób, jakiego się nie spodziewałem."
+    },
+    {
+      "i": 50,
+      "block": 19,
+      "start": 337.84,
+      "end": 343.68,
+      "text": "Poniżej uproszczona zabawka: pokazujesz ramieniu na ekranie ruch, a ono go powtarza."
+    },
+    {
+      "i": 51,
+      "block": 19,
+      "start": 344.3,
+      "end": 346.84,
+      "text": "To pierwszy krok, czyli naśladowanie."
+    },
+    {
+      "i": 52,
+      "block": 19,
+      "start": 347.56,
+      "end": 351.72,
+      "text": "Prawdziwe ramię zrobiło potem coś własnego, a tego zabawka nie pokaże."
+    },
+    {
+      "i": 53,
+      "block": 20,
+      "start": 352.26,
+      "end": 354.52,
+      "text": "Z tego momentu wzięła się moja hipoteza."
+    },
+    {
+      "i": 54,
+      "block": 20,
+      "start": 355.2,
+      "end": 369.14,
+      "text": "Tak jak duże modele językowe, w skrócie LLM-y, redefiniują pracę umysłową, tak Embodied AI, czyli sztuczna inteligencja z ciałem, zredefiniuje pracę fizyczną."
+    },
+    {
+      "i": 55,
+      "block": 20,
+      "start": 369.56,
+      "end": 373.56,
+      "text": "Skoro maszyna wykonuje po swojemu, człowiek przestaje być wykonawcą."
+    },
+    {
+      "i": 56,
+      "block": 20,
+      "start": 373.96,
+      "end": 377.24,
+      "text": "Staje się tym, kto wyznacza zadania, uczy i ocenia."
+    },
+    {
+      "i": 57,
+      "block": 20,
+      "start": 377.88,
+      "end": 381.34,
+      "text": "Praca człowieka przesuwa się więc z wykonania w stronę uczenia."
+    },
+    {
+      "i": 58,
+      "block": 21,
+      "start": 381.92,
+      "end": 387.84,
+      "text": "Jedno ramię z drukarki niczego tu nie dowodzi, więc sprawdzam hipotezę na cudzych wdrożeniach."
+    },
+    {
+      "i": 59,
+      "block": 21,
+      "start": 388.34,
+      "end": 395.26,
+      "text": "Nie patrzę na to neutralnie, więc powiem to otwarcie: Veles Systems pracuje z danymi ruchu dla maszyn."
+    },
+    {
+      "i": 60,
+      "block": 21,
+      "start": 395.84,
+      "end": 399.5,
+      "text": "Czytelnik ma prawo wziąć to pod uwagę przy każdym moim zdaniu."
+    },
+    {
+      "i": 61,
+      "block": 22,
+      "start": 400.04,
+      "end": 402.26,
+      "text": "Co mówią liczby, a czego nie mówią"
+    },
+    {
+      "i": 62,
+      "block": 23,
+      "start": 402.38,
+      "end": 405.42,
+      "text": "Karty i liczby poniżej mają jedno zadanie."
+    },
+    {
+      "i": 63,
+      "block": 23,
+      "start": 405.84,
+      "end": 408.3,
+      "text": "Pokazują, że maszyny już przejmują wykonanie."
+    },
+    {
+      "i": 64,
+      "block": 23,
+      "start": 408.84,
+      "end": 414.58,
+      "text": "O ludziach, którzy je uczą, dane mówią mało, i właśnie o tę lukę pytam w tym tekście."
+    },
+    {
+      "i": 65,
+      "block": 24,
+      "start": 415.2,
+      "end": 417.28,
+      "text": "Najbliższy dowód jest w magazynie."
+    },
+    {
+      "i": 66,
+      "block": 24,
+      "start": 417.8,
+      "end": 426.22,
+      "text": "Robot Digit firmy Agility Robotics, amerykańskiego producenta humanoidów, przenosi pojemniki z robota mobilnego na przenośnik."
+    },
+    {
+      "i": 67,
+      "block": 24,
+      "start": 426.74,
+      "end": 430.16,
+      "text": "Pracuje w magazynie GXO w stanie Georgia."
+    },
+    {
+      "i": 68,
+      "block": 24,
+      "start": 430.9,
+      "end": 435.12,
+      "text": "GXO prowadzi magazyny i centra dystrybucji dla innych firm."
+    },
+    {
+      "i": 69,
+      "block": 24,
+      "start": 435.6,
+      "end": 441.98,
+      "text": "Do listopada 2025 roku Digit przeniósł tam ponad 100 tys. pojemników."
+    },
+    {
+      "i": 70,
+      "block": 24,
+      "start": 442.74,
+      "end": 445.26,
+      "text": "Maszyna przejęła więc konkretną czynność."
+    },
+    {
+      "i": 71,
+      "block": 24,
+      "start": 445.76,
+      "end": 451.92,
+      "text": "Jest to jedno wąskie zadanie, a komunikat firmy nie podaje, ile Digitów tam pracuje."
+    },
+    {
+      "i": 72,
+      "block": 24,
+      "start": 452.66,
+      "end": 459.06,
+      "text": "W październiku 2026 roku firmy ogłosiły wdrożenie w dwóch kolejnych stanach."
+    },
+    {
+      "i": 73,
+      "block": 25,
+      "start": 459.74,
+      "end": 462.62,
+      "text": "Dla mojej tezy ważniejsze jest coś innego."
+    },
+    {
+      "i": 74,
+      "block": 25,
+      "start": 463.42,
+      "end": 470.52,
+      "text": "Agility pisze, że nowych czynności Digit uczy się najpierw z pokazów, w których człowiek prowadzi go zdalnie."
+    },
+    {
+      "i": 75,
+      "block": 25,
+      "start": 471.24,
+      "end": 473.78,
+      "text": "Dopiero potem przychodzi trening i symulacja."
+    },
+    {
+      "i": 76,
+      "block": 25,
+      "start": 474.44,
+      "end": 476.06,
+      "text": "Digita wciąż uczą ludzie."
+    },
+    {
+      "i": 77,
+      "block": 26,
+      "start": 476.64,
+      "end": 478.92,
+      "text": "Szerszy obraz zależy od ciała maszyny."
+    },
+    {
+      "i": 78,
+      "block": 26,
+      "start": 479.52,
+      "end": 486.18,
+      "text": "Pojazdy, drony i roboty magazynowe działają na dużą skalę, ciężarówki bez kierowcy dopiero zaczynają."
+    },
+    {
+      "i": 79,
+      "block": 26,
+      "start": 486.78,
+      "end": 491.5,
+      "text": "Humanoidy, czyli roboty o ludzkiej sylwetce, to na razie wąskie wdrożenia."
+    },
+    {
+      "i": 80,
+      "block": 26,
+      "start": 492.2,
+      "end": 503.34,
+      "text": "Międzynarodowa Federacja Robotyki (IFR) pisze w raporcie z 2026 roku, że większość z nich to wciąż prototypy albo pilotaże."
+    },
+    {
+      "i": 81,
+      "block": 26,
+      "start": 504,
+      "end": 509.98,
+      "text": "Liczby na kartach poniżej pochodzą z komunikatów samych firm i nie znalazłem ich niezależnego potwierdzenia."
+    },
+    {
+      "i": 82,
+      "block": 27,
+      "start": 510.56,
+      "end": 515.88,
+      "text": "Prognozy dotyczące pracy są ostrożniejsze, niż sugerują nagłówki, i mierzą różne rzeczy."
+    },
+    {
+      "i": 83,
+      "block": 27,
+      "start": 516.48,
+      "end": 524.76,
+      "text": "Światowe Forum Ekonomiczne zapytało ponad tysiąc dużych firm między majem a wrześniem 2024 roku."
+    },
+    {
+      "i": 84,
+      "block": 27,
+      "start": 525.66,
+      "end": 539.32,
+      "text": "Z ich odpowiedzi i danych Międzynarodowej Organizacji Pracy WEF szacuje, że do 2030 roku powstanie 170 mln miejsc pracy, a zniknie 92 mln."
+    },
+    {
+      "i": 85,
+      "block": 27,
+      "start": 539.92,
+      "end": 543.02,
+      "text": "Bilans: 78 mln na plus."
+    },
+    {
+      "i": 86,
+      "block": 28,
+      "start": 543.9,
+      "end": 555.04,
+      "text": "W rozdziale o perspektywach pracy raport wskazuje robotykę i systemy autonomiczne jako trend, który zabierze netto najwięcej: około 5 mln miejsc w różnych zawodach."
+    },
+    {
+      "i": 87,
+      "block": 28,
+      "start": 555.64,
+      "end": 560.3,
+      "text": "To szacunek dla całej gospodarki, a nie liczba etatów w branży robotycznej."
+    },
+    {
+      "i": 88,
+      "block": 29,
+      "start": 560.96,
+      "end": 566.66,
+      "text": "Dwie inne analizy mierzą co innego: McKinsey i Polski Instytut Ekonomiczny."
+    },
+    {
+      "i": 89,
+      "block": 30,
+      "start": 567.28,
+      "end": 569.34,
+      "text": "Nadzór to jeszcze nie uczenie maszyn."
+    },
+    {
+      "i": 90,
+      "block": 30,
+      "start": 569.78,
+      "end": 579.92,
+      "text": "Analiza PIE opiera się na rozmowach z kadrą firm, a szacunek WEF dotyczy całej gospodarki, więc obie mogą być prawdziwe."
+    },
+    {
+      "i": 91,
+      "block": 30,
+      "start": 580.72,
+      "end": 589.18,
+      "text": "Wniosek dla mojej tezy: żadna z trzech nie mierzy tego, o co pytam, czyli ilu ludzi nauczy maszyny i jak się tego nauczą."
+    },
+    {
+      "i": 92,
+      "block": 31,
+      "start": 589.64,
+      "end": 591.34,
+      "text": "Maszyna już przenosi pojemnik."
+    },
+    {
+      "i": 93,
+      "block": 31,
+      "start": 591.8,
+      "end": 596.86,
+      "text": "Kto będzie umiał ją nauczyć następnego zadania i jak zdobędzie potrzebne doświadczenie?"
+    },
+    {
+      "i": 94,
+      "block": 31,
+      "start": 597.64,
+      "end": 603.28,
+      "text": "Z liczb wynikają trzy pytania: o skalę, o tempo i o szczebel wejścia."
+    },
+    {
+      "i": 95,
+      "block": 31,
+      "start": 604.06,
+      "end": 605.5,
+      "text": "Żadne nie ma dziś odpowiedzi."
+    },
+    {
+      "i": 96,
+      "block": 31,
+      "start": 606.2,
+      "end": 614.06,
+      "text": "Przy pierwszym mam tylko przypuszczenie, bez źródła: jeden operator może pilnować wielu maszyn, więc miejsc może być niewiele."
+    },
+    {
+      "i": 97,
+      "block": 31,
+      "start": 614.68,
+      "end": 617.54,
+      "text": "Przy drugim opieram się na raporcie Allianz Research."
+    },
+    {
+      "i": 98,
+      "block": 32,
+      "start": 618.06,
+      "end": 618.78,
+      "text": "Kto przetrwa"
+    },
+    {
+      "i": 99,
+      "block": 33,
+      "start": 619.38,
+      "end": 626.38,
+      "text": "Teraz prognoza, którą stawiam sam: przetrwają ci, którzy porzucą ambicję, by wykonywać swoją pracę samodzielnie."
+    },
+    {
+      "i": 100,
+      "block": 33,
+      "start": 627.04,
+      "end": 640.38,
+      "text": "Zajmą się za to delegowaniem jej agentom i będą kształtować swoje tworzywo pośrednio, przez agentów, zarówno w świecie cyfrowym, jak i w rzeczywistym, czyli przez Embodied AI."
+    },
+    {
+      "i": 101,
+      "block": 33,
+      "start": 641.1,
+      "end": 645.58,
+      "text": "Nie porzucamy przy tym rzemiosła, tylko ambicję robienia wszystkiego własnymi rękami."
+    },
+    {
+      "i": 102,
+      "block": 33,
+      "start": 646.18,
+      "end": 650.86,
+      "text": "Rzemiosło jest potrzebne, żeby ocenić, czego uczyć i czy maszyna robi dobrze."
+    },
+    {
+      "i": 103,
+      "block": 34,
+      "start": 651.36,
+      "end": 655.66,
+      "text": "To jest zakład, nie ustalenie, i nie zamyka żadnego z trzech pytań."
+    },
+    {
+      "i": 104,
+      "block": 34,
+      "start": 656.14,
+      "end": 663.08,
+      "text": "Trzecie z nich wraca do maszyny, która przenosi pojemnik w magazynie: kto będzie umiał nauczyć ją następnego zadania."
+    },
+    {
+      "i": 105,
+      "block": 35,
+      "start": 663.68,
+      "end": 668.64,
+      "text": "Ta zmiana dotknie także ludzi, którzy dziś niczego nie projektują ani nie programują."
+    },
+    {
+      "i": 106,
+      "block": 35,
+      "start": 669.2,
+      "end": 677.2,
+      "text": "Magazynier, kierowca i pracownik linii będą musieli rozstrzygnąć, czy dalej wykonywać, czy uczyć się kierowania maszynami."
+    },
+    {
+      "i": 107,
+      "block": 35,
+      "start": 677.66,
+      "end": 686.78,
+      "text": "Dlatego na te trzy pytania muszą odpowiedzieć ludzie, którzy decydują o szkołach, szkoleniach i zasadach zatrudnienia, a nie autor jednego bloga."
+    },
+    {
+      "i": 108,
+      "block": 36,
+      "start": 687.56,
+      "end": 688.46,
+      "text": "Świat bez filmu"
+    },
+    {
+      "i": 109,
+      "block": 37,
+      "start": 688.58,
+      "end": 690.98,
+      "text": "Wyobraźnia i odwaga to jeszcze nie wszystko."
+    },
+    {
+      "i": 110,
+      "block": 37,
+      "start": 691.6,
+      "end": 697.94,
+      "text": "Kto ma uczyć maszynę, musi znać rzemiosło na tyle, żeby ocenić jej wynik i nauczyć następcę."
+    },
+    {
+      "i": 111,
+      "block": 37,
+      "start": 698.64,
+      "end": 703.42,
+      "text": "Bez tego wyobraźnia nie ma czym sprawdzić, czy maszyna zrobiła to, co trzeba."
+    },
+    {
+      "i": 112,
+      "block": 38,
+      "start": 704.1,
+      "end": 705.18,
+      "text": "Wracam do początku."
+    },
+    {
+      "i": 113,
+      "block": 38,
+      "start": 705.72,
+      "end": 713.64,
+      "text": "Musiałem wyobrazić sobie świat bez produkcji filmowej w dzisiejszej postaci, żeby w ogóle wiedzieć, do czego się przygotowywać."
+    },
+    {
+      "i": 114,
+      "block": 38,
+      "start": 714.18,
+      "end": 721.2,
+      "text": "Z robotami będzie podobnie: będzie je uczył ten, kto wyobrazi sobie, co mają robić w świecie, którego jeszcze nie ma."
+    },
+    {
+      "i": 115,
+      "block": 38,
+      "start": 721.88,
+      "end": 725.44,
+      "text": "Wyobraźnia i odwaga są więc kompetencjami nauczyciela maszyn."
+    },
+    {
+      "i": 116,
+      "block": 39,
+      "start": 726.06,
+      "end": 728.48,
+      "text": "Nie wiem, ile miejsc pracy z tego powstanie."
+    },
+    {
+      "i": 117,
+      "block": 39,
+      "start": 729.16,
+      "end": 734.1,
+      "text": "Wiem, że o tym, kto na tej zmianie skorzysta, zadecyduje to, czego zaczniemy uczyć."
+    },
+    {
+      "i": 118,
+      "block": 39,
+      "start": 734.64,
+      "end": 744.4,
+      "text": "Potrzebna jest odwaga, żeby oddać wykonanie maszynie i wziąć odpowiedzialność za to, czego ją uczymy, bez gubienia rzemiosła, które pozwala ocenić jej pracę."
+    }
+  ]
+}

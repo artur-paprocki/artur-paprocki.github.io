@@ -7,6 +7,7 @@ heroLight: ill-kto-uczy-roboty-1400
 heroDark: dill-kto-uczy-roboty-1400
 heroAlt: "Widok z góry na okrągły stół: grafik z kartką, informatyk z laptopem, inżynier z rysunkiem technicznym, a na czwartym miejscu pomarańczowe ramię robota — luźny szkic ołówkiem z akwarelą"
 readingTime: 7
+audio: /assets/audio/kto-uczy-roboty-pl.mp3
 theses:
   - "Tak jak duże modele językowe, w skrócie LLM-y, redefiniują pracę umysłową, tak Embodied AI, czyli sztuczna inteligencja z ciałem, zredefiniuje pracę fizyczną."
   - "Praca człowieka przesuwa się więc z wykonania w stronę uczenia."
@@ -69,7 +70,17 @@ theses:
 
 Zapamiętałem jedną myśl Janusza Kaniewskiego, polskiego projektanta samochodów, który współprojektował [Ferrari California i 458 Italię](https://culture.pl/en/article/edgy-new-car-designs-from-poland) i zostawił książkę [„Design. Wykłady i rozmowy o projektowaniu przyszłości”](https://thepolishbookstore.com/en/p/201072/design-wyklady-i-rozmowy-o-projektowaniu-przyszlosci). Podaję ją tak, jak ją pamiętam, nie jako cytat: jeśli chcesz stworzyć ludziom produkty lub usługi, wyobraź sobie świat, w którym będą żyli. Został mi w głowie jego przykład z Ferrari: status będą pokazywać same kluczyki do niego, a nie posiadanie auta. Chodzi o to, że status przestanie wynikać z posiadania rzeczy, a kto chce projektować dla takiego świata, musi go sobie najpierw wyobrazić.
 
+<figure class="still-ill" data-wstawka>
+<img src="/assets/stills/ferrari-458-italia.jpg" alt="Białe Ferrari 458 Italia widziane z przodu" loading="lazy" style="display:block;width:100%;height:auto">
+<figcaption>Ferrari 458 Italia, jedno z aut, przy których pracował Kaniewski. Fot. Vauxford, Wikimedia Commons, CC BY-SA 4.0.</figcaption>
+</figure>
+
 Prowadzę Veles Productions, warszawską firmę produkcji kreatywnej: film, telewizja, wirtualna produkcja, przechwytywanie ruchu. Sam musiałem zrobić podobny krok. Trzeba było wyobrazić sobie świat bez produktów i usług, które dziś widzimy, na przykład bez produkcji filmowej w dzisiejszej postaci, czyli tej, którą sam robię.
+
+<figure class="still-ill" data-wstawka>
+<iframe src="https://www.youtube-nocookie.com/embed/ECIYtVGmYPY?start=289&end=302&hl=en" title="Janusz Kaniewski na TEDxPoznań o projektowaniu przyszłości" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption>Janusz Kaniewski (TEDxPoznań, 2014): „Jak będzie to miasto wyglądało? Ja projektując teraz muszę wiedzieć, jak będzie wyglądał kontekst tego, gdzie będzie mój projekt za 10–15 lat.”</figcaption>
+</figure>
 
 ## Rok 2022 i Veles Systems
 
@@ -174,6 +185,13 @@ Rozumiem grafików cyfrowych, którzy mówią, że Midjourney kradnie im talent.
 
 Maszyny uczyły się więc najpierw na pracach ludzi, których zajęcie potem przejęły. Założyciel Midjourney [przyznał w 2022 roku](https://petapixel.com/2022/12/21/midjourny-founder-admits-to-using-a-hundred-million-images-without-consent/), że firma nie pytała artystów o zgodę. W 2023 roku chińscy ilustratorzy gier [opowiadali dziennikarzom](https://restofworld.org/2023/ai-china-video-game-layoffs-illustrators/), że studia zwalniają ich między innymi dlatego, że obrazy robi program. Napisałem o tym w eseju z 2024 roku.
 
+<figure class="cytat-gosc" data-wstawka style="display:flex;gap:22px;align-items:center;margin:40px 0 44px;padding:22px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)">
+<div>
+<div style="font-size:1.3em;line-height:1.4;font-style:italic">„Nie. Nie ma tak naprawdę sposobu, żeby zdobyć sto milionów obrazów i wiedzieć, skąd pochodzą.”</div>
+<div style="margin-top:12px;font-size:14px;color:var(--muted)">David Holz, założyciel Midjourney, na pytanie, czy prosili artystów o zgodę (rozmowa z „Forbesem”, 2022, <a href="https://petapixel.com/2022/12/21/midjourny-founder-admits-to-using-a-hundred-million-images-without-consent/">za PetaPixel</a>)</div>
+</div>
+</figure>
+
 <aside class="wyimek">Sztuczna inteligencja pozbawiła setki koncept artystów pracy, wykorzystując ich styl w procesie uczenia się.<span class="wyimek-autor">— Artur Paprocki, esej z 2024 roku</span></aside>
 
 Liczba to moja ocena z 2024 roku, nie pomiar.
@@ -186,6 +204,13 @@ Liczba to moja ocena z 2024 roku, nie pomiar.
 </figure>
 
 To, że program przejął czynność, nie rozstrzyga, co zrobi człowiek, który ją wykonywał. To jego wybór.
+
+<figure class="cytat-gosc" data-wstawka style="display:flex;gap:22px;align-items:center;margin:40px 0 44px;padding:22px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)">
+<div>
+<div style="font-size:1.3em;line-height:1.4;font-style:italic">„AI rozwija się w tempie, które daleko przekracza naszą wyobraźnię. Dwie osoby mogłyby wykonać pracę, którą kiedyś wykonywało dziesięć.”</div>
+<div style="margin-top:12px;font-size:14px;color:var(--muted)">Xu Yingying, ilustratorka gier z Chongqing (<a href="https://restofworld.org/2023/ai-china-video-game-layoffs-illustrators/">Rest of World</a>, kwiecień 2023)</div>
+</div>
+</figure>
 
 ## Ramię, które wykonało zadanie po swojemu
 
@@ -234,6 +259,14 @@ Poniżej uproszczona zabawka: pokazujesz ramieniu na ekranie ruch, a ono go powt
 {% include "components/gra-teleop.liquid" %}
 
 Z tego momentu wzięła się moja hipoteza. Tak jak duże modele językowe, w skrócie LLM-y, redefiniują pracę umysłową, tak Embodied AI, czyli sztuczna inteligencja z ciałem, zredefiniuje pracę fizyczną. Skoro maszyna wykonuje po swojemu, człowiek przestaje być wykonawcą. Staje się tym, kto wyznacza zadania, uczy i ocenia. Praca człowieka przesuwa się więc z wykonania w stronę uczenia.
+
+<figure class="cytat-gosc" data-wstawka style="display:flex;gap:22px;align-items:center;margin:40px 0 44px;padding:22px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)">
+<img src="/assets/stills/portret-jensen-huang.jpg" alt="Jensen Huang" width="108" height="140" loading="lazy" style="width:108px;height:140px;object-fit:cover;border-radius:5px;flex:none">
+<div>
+<div style="font-size:1.3em;line-height:1.4;font-style:italic">„Moment ChatGPT dla robotyki ogólnego przeznaczenia jest tuż za rogiem.”</div>
+<div style="margin-top:12px;font-size:14px;color:var(--muted)">Jensen Huang, szef NVIDII (targi CES, styczeń 2025, <a href="https://www.youtube.com/watch?v=k82RwXqZHY8&t=4598s">nagranie</a>). Fot. Anders Eidesvik, CC BY-SA 4.0</div>
+</div>
+</figure>
 
 <figure class="os">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 310" width="100%" style="display:block;max-width:480px;margin:0 auto;height:auto" role="img" aria-labelledby="e10-t e10-d" class="ke" id="e10">
@@ -307,7 +340,20 @@ Najbliższy dowód jest w magazynie. Robot Digit firmy Agility Robotics, ameryka
 
 Dla mojej tezy ważniejsze jest coś innego. Agility pisze, że nowych czynności Digit uczy się najpierw z pokazów, w których człowiek prowadzi go zdalnie. Dopiero potem przychodzi trening i symulacja. Digita wciąż uczą ludzie.
 
+<figure class="still-ill" data-wstawka>
+<iframe src="https://www.youtube-nocookie.com/embed/w-CGSQAO5-Q?start=90&end=107&hl=en" title="Toyota Research Institute: jak uczymy roboty nowych zachowań" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<figcaption>Toyota Research Institute, laboratorium badawcze Toyoty (wrzesień 2023): „Zaczyna się od tego, że nauczyciel, sterując robotem zdalnie, pokazuje mu kilka umiejętności. (…) Często uczymy robota po południu, zostawiamy go, żeby uczył się przez noc, a rano zastajemy działające nowe zachowanie.”</figcaption>
+</figure>
+
 Szerszy obraz zależy od ciała maszyny. Pojazdy, drony i roboty magazynowe działają na dużą skalę, ciężarówki bez kierowcy dopiero zaczynają. Humanoidy, czyli roboty o ludzkiej sylwetce, to na razie wąskie wdrożenia. Międzynarodowa Federacja Robotyki (IFR) pisze w [raporcie z 2026 roku](https://ifr.org/img/worldrobotics/Executive_Summary_WR_2026_-_Industrial_Robots.pdf), że większość z nich to wciąż prototypy albo pilotaże. Liczby na kartach poniżej pochodzą z komunikatów samych firm i nie znalazłem ich niezależnego potwierdzenia.
+
+<figure class="cytat-gosc" data-wstawka style="display:flex;gap:22px;align-items:center;margin:40px 0 44px;padding:22px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)">
+<img src="/assets/stills/portret-rodney-brooks.jpg" alt="Rodney Brooks" width="108" height="140" loading="lazy" style="width:108px;height:140px;object-fit:cover;border-radius:5px;flex:none">
+<div>
+<div style="font-size:1.3em;line-height:1.4;font-style:italic">„Moim zdaniem wiara, że stanie się to w ciągu najbliższych dziesięcioleci, to czysta fantazja.”</div>
+<div style="margin-top:12px;font-size:14px;color:var(--muted)">Rodney Brooks, robotyk, współzałożyciel iRobot, o planie, by humanoidy zastąpiły ludzi w pracy ręcznej (<a href="https://rodneybrooks.com/why-todays-humanoids-wont-learn-dexterity/">własny blog</a>, wrzesień 2025). Fot. Christopher Michel, CC BY-SA 4.0</div>
+</div>
+</figure>
 
 <figure class="karty" id="e11">
 <span class="k-pyt">Skala produkcyjna</span>
@@ -431,6 +477,13 @@ Ta zmiana dotknie także ludzi, którzy dziś niczego nie projektują ani nie pr
 Wyobraźnia i odwaga to jeszcze nie wszystko. Kto ma uczyć maszynę, musi znać rzemiosło na tyle, żeby ocenić jej wynik i nauczyć następcę. Bez tego wyobraźnia nie ma czym sprawdzić, czy maszyna zrobiła to, co trzeba.
 
 Wracam do początku. Musiałem wyobrazić sobie świat bez produkcji filmowej w dzisiejszej postaci, żeby w ogóle wiedzieć, do czego się przygotowywać. Z robotami będzie podobnie: będzie je uczył ten, kto wyobrazi sobie, co mają robić w świecie, którego jeszcze nie ma. Wyobraźnia i odwaga są więc kompetencjami nauczyciela maszyn.
+
+<figure class="cytat-gosc" data-wstawka style="display:flex;gap:22px;align-items:center;margin:40px 0 44px;padding:22px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)">
+<div>
+<div style="font-size:1.3em;line-height:1.4;font-style:italic">„Projektant to jest bardzo piękny zawód. Wymyślanie wszystkiego od początku i życie w przyszłości.”</div>
+<div style="margin-top:12px;font-size:14px;color:var(--muted)">Janusz Kaniewski, projektant (<a href="https://www.designalive.pl/5-lat-temu-w-wieku-41-lat-odszedl-janusz-kaniewski-wspominamy-naszego-przyjaciela/">wywiad w „Design Alive”</a>, 2013)</div>
+</div>
+</figure>
 
 <figure class="hero-ill">
 <span class="only-light">{% img "src/assets/ill/light/ill-kto-uczy-roboty-2-1400.jpg", "Pusta hala, trzy kamery pod pokrowcami i pomarańczowe ramię robota, które czeka — ołówek i akwarela" %}</span>

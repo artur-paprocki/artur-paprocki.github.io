@@ -1,0 +1,842 @@
+{
+  "version": 1,
+  "slug": "kto-uczy-roboty",
+  "lang": "en",
+  "source": "forced-alignment",
+  "duration": 696.5,
+  "sentences": [
+    {
+      "i": 0,
+      "block": 0,
+      "start": 0.08,
+      "end": 3.22,
+      "text": "One idea from Janusz Kaniewski has stayed with me."
+    },
+    {
+      "i": 1,
+      "block": 0,
+      "start": 3.9,
+      "end": 13.24,
+      "text": "He was a Polish car designer who co-designed the Ferrari California and the 458 Italia and left behind a book, “Design."
+    },
+    {
+      "i": 2,
+      "block": 0,
+      "start": 13.8,
+      "end": 21.64,
+      "text": "Wykłady i rozmowy o projektowaniu przyszłości” (“Design: Lectures and Conversations on Designing the Future”)."
+    },
+    {
+      "i": 3,
+      "block": 0,
+      "start": 22.7,
+      "end": 30.28,
+      "text": "I give it the way I remember it, not as a quote: if you want to make products or services for people, imagine the world they will live in."
+    },
+    {
+      "i": 4,
+      "block": 0,
+      "start": 30.96,
+      "end": 37.5,
+      "text": "His Ferrari example stuck in my head: status will be shown by the car keys alone, not by owning the car."
+    },
+    {
+      "i": 5,
+      "block": 0,
+      "start": 38.08,
+      "end": 45.58,
+      "text": "The point is that status will stop coming from owning things, and whoever wants to design for such a world has to imagine it first."
+    },
+    {
+      "i": 6,
+      "block": 1,
+      "start": 46.5,
+      "end": 54.5,
+      "text": "I run Veles Productions, a creative production company in Warsaw: film, television, virtual production, motion capture."
+    },
+    {
+      "i": 7,
+      "block": 1,
+      "start": 55.38,
+      "end": 57.24,
+      "text": "I had to take a similar step myself."
+    },
+    {
+      "i": 8,
+      "block": 1,
+      "start": 57.88,
+      "end": 66.88,
+      "text": "I had to imagine a world without the products and services we see today, for example without film production in its current form, the very form I practise."
+    },
+    {
+      "i": 9,
+      "block": 2,
+      "start": 67.82,
+      "end": 69.76,
+      "text": "2022 and Veles Systems"
+    },
+    {
+      "i": 10,
+      "block": 3,
+      "start": 70.5,
+      "end": 77.64,
+      "text": "I call my first conversation with ChatGPT 3.5, in 2022, a game of chess in the head."
+    },
+    {
+      "i": 11,
+      "block": 3,
+      "start": 78.48,
+      "end": 88.54,
+      "text": "Judging a game by a single move is a bad idea: whoever sees five moves ahead sees that the whole field is changing, and a move that loses today may win in the future."
+    },
+    {
+      "i": 12,
+      "block": 3,
+      "start": 89.28,
+      "end": 93.08,
+      "text": "Today that move, to me, looks like giving up part of my own work."
+    },
+    {
+      "i": 13,
+      "block": 4,
+      "start": 93.82,
+      "end": 99.24,
+      "text": "I understood then that it would be very hard to say which skills people will need a few years from now."
+    },
+    {
+      "i": 14,
+      "block": 4,
+      "start": 100.18,
+      "end": 104.8,
+      "text": "This is how I see it: skills based on knowledge are moving into the background."
+    },
+    {
+      "i": 15,
+      "block": 4,
+      "start": 105.44,
+      "end": 111.12,
+      "text": "Courage and thinking about the future, that is, the ability to imagine it, are moving to the front."
+    },
+    {
+      "i": 16,
+      "block": 4,
+      "start": 111.98,
+      "end": 120.58,
+      "text": "That is how Veles Systems was born, my second company: motion data for machines, automation of story production, and robots."
+    },
+    {
+      "i": 17,
+      "block": 5,
+      "start": 121.22,
+      "end": 123.26,
+      "text": "A team from opposite ends of the skill map"
+    },
+    {
+      "i": 18,
+      "block": 6,
+      "start": 123.32,
+      "end": 128.66,
+      "text": "At Telewizja Polska, Poland’s public broadcaster, I headed the graphics studio."
+    },
+    {
+      "i": 19,
+      "block": 6,
+      "start": 129.38,
+      "end": 138.82,
+      "text": "On my own initiative I also took on projects deploying real-time graphics in the Vizrt system, the kind of graphics a computer draws on the fly, while the show is on air."
+    },
+    {
+      "i": 20,
+      "block": 7,
+      "start": 139.7,
+      "end": 152.48,
+      "text": "What I enjoyed most, though, was building a workplace where graphic designers, IT specialists and engineers, people from opposite ends of the skill map and very different in temperament too, become one whole."
+    },
+    {
+      "i": 21,
+      "block": 7,
+      "start": 153.32,
+      "end": 154.96,
+      "text": "They had to be taught to get along."
+    },
+    {
+      "i": 22,
+      "block": 8,
+      "start": 155.88,
+      "end": 158.24,
+      "text": "Today new team members are joining that table."
+    },
+    {
+      "i": 23,
+      "block": 8,
+      "start": 158.9,
+      "end": 165.18,
+      "text": "First agents, programs you can hand a whole task to, and now also machines that move in the real world."
+    },
+    {
+      "i": 24,
+      "block": 8,
+      "start": 165.82,
+      "end": 172.48,
+      "text": "Organising their work and teaching them is the same job I have known for years, only with a new kind of colleague at the table."
+    },
+    {
+      "i": 25,
+      "block": 8,
+      "start": 173.24,
+      "end": 180.2,
+      "text": "With people and with machines it starts the same way: you have to agree on a common language and on who does what."
+    },
+    {
+      "i": 26,
+      "block": 9,
+      "start": 181.56,
+      "end": 183.62,
+      "text": "The designer whose seat a program took"
+    },
+    {
+      "i": 27,
+      "block": 10,
+      "start": 184.2,
+      "end": 193.7,
+      "text": "A management report from 2023 contains this sentence: we let our concept artist go, the person who drew the early concepts, and we hired Midjourney."
+    },
+    {
+      "i": 28,
+      "block": 10,
+      "start": 194.56,
+      "end": 195.96,
+      "text": "I took over the art direction."
+    },
+    {
+      "i": 29,
+      "block": 11,
+      "start": 196.5,
+      "end": 200.18,
+      "text": "I understand digital artists who say Midjourney is stealing their talent."
+    },
+    {
+      "i": 30,
+      "block": 11,
+      "start": 200.76,
+      "end": 210.88,
+      "text": "On the other hand, I have heard from art directors at game studios that the number of illustrations a director can make alone on a project is many times higher, and without wrestling with human egos."
+    },
+    {
+      "i": 31,
+      "block": 11,
+      "start": 211.76,
+      "end": 215.24,
+      "text": "It sounds controversial, but that is how it was told to me."
+    },
+    {
+      "i": 32,
+      "block": 11,
+      "start": 215.9,
+      "end": 220.9,
+      "text": "In my view technology will inevitably push out the execution itself, the drawing."
+    },
+    {
+      "i": 33,
+      "block": 12,
+      "start": 221.56,
+      "end": 226,
+      "text": "So machines first learned from the work of the people whose jobs they later took over."
+    },
+    {
+      "i": 34,
+      "block": 12,
+      "start": 226.82,
+      "end": 232.16,
+      "text": "The founder of Midjourney admitted in 2022 that the company had not asked artists for consent."
+    },
+    {
+      "i": 35,
+      "block": 12,
+      "start": 232.8,
+      "end": 240.68,
+      "text": "In 2023 Chinese game illustrators told reporters that studios were letting them go partly because a program makes the pictures."
+    },
+    {
+      "i": 36,
+      "block": 12,
+      "start": 241.56,
+      "end": 243.98,
+      "text": "I wrote about it in an essay in 2024."
+    },
+    {
+      "i": 37,
+      "block": 13,
+      "start": 244.74,
+      "end": 248.62,
+      "text": "The number is my own estimate from 2024, not a measurement."
+    },
+    {
+      "i": 38,
+      "block": 14,
+      "start": 249.24,
+      "end": 254.72,
+      "text": "A program taking over a task does not settle what the person who used to do it will do next."
+    },
+    {
+      "i": 39,
+      "block": 14,
+      "start": 255.46,
+      "end": 257.2,
+      "text": "That choice is theirs."
+    },
+    {
+      "i": 40,
+      "block": 15,
+      "start": 257.74,
+      "end": 259.8,
+      "text": "The arm that did the task its own way"
+    },
+    {
+      "i": 41,
+      "block": 16,
+      "start": 260.519,
+      "end": 267.28,
+      "text": "Something similar happened to us in the physical world: a machine took over the execution, and we moved on to teaching."
+    },
+    {
+      "i": 42,
+      "block": 16,
+      "start": 268.04,
+      "end": 276.14,
+      "text": "It was not a big industrial robot, only a very simplified arm with a simple kinematic chain, printed on an ordinary 3D printer."
+    },
+    {
+      "i": 43,
+      "block": 16,
+      "start": 277.04,
+      "end": 280.12,
+      "text": "We started teaching it and were surprised how fast it got better."
+    },
+    {
+      "i": 44,
+      "block": 17,
+      "start": 280.78,
+      "end": 288.14,
+      "text": "First came an ordinary tutorial from NVIDIA, the chip maker, and at the end, learning by watching a person through a camera."
+    },
+    {
+      "i": 45,
+      "block": 17,
+      "start": 288.84,
+      "end": 292.22,
+      "text": "It was taught to draw by another language model, not by a human."
+    },
+    {
+      "i": 46,
+      "block": 17,
+      "start": 292.9,
+      "end": 295.54,
+      "text": "We gave that model tasks and judged the result."
+    },
+    {
+      "i": 47,
+      "block": 18,
+      "start": 296.24,
+      "end": 304.84,
+      "text": "Just as a large language model answers fluidly, not in jumps like “yes” or “no”, the arm’s movement became continuous and human."
+    },
+    {
+      "i": 48,
+      "block": 18,
+      "start": 305.7,
+      "end": 307.38,
+      "text": "The strongest moment came later."
+    },
+    {
+      "i": 49,
+      "block": 18,
+      "start": 307.94,
+      "end": 310.48,
+      "text": "The arm got a task: make a move."
+    },
+    {
+      "i": 50,
+      "block": 18,
+      "start": 311.24,
+      "end": 314.54,
+      "text": "It did it its own way, in a manner I did not expect."
+    },
+    {
+      "i": 51,
+      "block": 19,
+      "start": 315.54,
+      "end": 321.12,
+      "text": "Below is a simplified toy: you show a movement to an arm on the screen, and it repeats it."
+    },
+    {
+      "i": 52,
+      "block": 19,
+      "start": 321.88,
+      "end": 324.52,
+      "text": "That is the first step, imitation."
+    },
+    {
+      "i": 53,
+      "block": 19,
+      "start": 325.12,
+      "end": 329.24,
+      "text": "The real arm later did something of its own, and the toy will not show that."
+    },
+    {
+      "i": 54,
+      "block": 20,
+      "start": 329.64,
+      "end": 331.62,
+      "text": "That moment gave me my hypothesis."
+    },
+    {
+      "i": 55,
+      "block": 20,
+      "start": 332.3,
+      "end": 343.32,
+      "text": "Just as large language models, LLMs for short, are redefining mental work, Embodied AI, artificial intelligence with a body, will redefine physical work."
+    },
+    {
+      "i": 56,
+      "block": 20,
+      "start": 343.94,
+      "end": 348.72,
+      "text": "If the machine does the task its own way, the human stops being the one who executes."
+    },
+    {
+      "i": 57,
+      "block": 20,
+      "start": 349.32,
+      "end": 353.22,
+      "text": "The human becomes the one who sets tasks, teaches and judges."
+    },
+    {
+      "i": 58,
+      "block": 20,
+      "start": 353.86,
+      "end": 356.34,
+      "text": "So human work shifts from doing toward teaching."
+    },
+    {
+      "i": 59,
+      "block": 21,
+      "start": 357.24,
+      "end": 362.44,
+      "text": "One printed arm proves nothing here, so I test the hypothesis against other people’s deployments."
+    },
+    {
+      "i": 60,
+      "block": 21,
+      "start": 363.5,
+      "end": 370.82,
+      "text": "I do not look at this neutrally, so I will say it openly: Veles Systems works with motion data for machines."
+    },
+    {
+      "i": 61,
+      "block": 21,
+      "start": 371.44,
+      "end": 375.06,
+      "text": "The reader has every right to weigh each of my sentences with that in mind."
+    },
+    {
+      "i": 62,
+      "block": 22,
+      "start": 375.8,
+      "end": 378.22,
+      "text": "What the numbers say, and what they do not"
+    },
+    {
+      "i": 63,
+      "block": 23,
+      "start": 379.26,
+      "end": 381.7,
+      "text": "The cards and numbers below have one job."
+    },
+    {
+      "i": 64,
+      "block": 23,
+      "start": 382.28,
+      "end": 385.54,
+      "text": "They show that machines are already taking over execution."
+    },
+    {
+      "i": 65,
+      "block": 23,
+      "start": 386.2,
+      "end": 391.9,
+      "text": "The data say little about the people who teach them, and that gap is what I am asking about in this text."
+    },
+    {
+      "i": 66,
+      "block": 24,
+      "start": 392.48,
+      "end": 394.66,
+      "text": "The closest evidence is in a warehouse."
+    },
+    {
+      "i": 67,
+      "block": 24,
+      "start": 395.44,
+      "end": 403.46,
+      "text": "Digit, a robot from Agility Robotics, an American maker of humanoids, moves totes from a mobile robot onto a conveyor."
+    },
+    {
+      "i": 68,
+      "block": 24,
+      "start": 404.02,
+      "end": 407.24,
+      "text": "It works in a GXO warehouse in the state of Georgia."
+    },
+    {
+      "i": 69,
+      "block": 24,
+      "start": 407.96,
+      "end": 411.82,
+      "text": "GXO runs warehouses and distribution centres for other companies."
+    },
+    {
+      "i": 70,
+      "block": 24,
+      "start": 412.46,
+      "end": 416.78,
+      "text": "By November 2025 Digit had moved more than 100,000 totes there."
+    },
+    {
+      "i": 71,
+      "block": 24,
+      "start": 417.42,
+      "end": 420.06,
+      "text": "So a machine has taken over a specific task."
+    },
+    {
+      "i": 72,
+      "block": 24,
+      "start": 420.56,
+      "end": 425.38,
+      "text": "It is one narrow task, and the company announcement does not say how many Digits work there."
+    },
+    {
+      "i": 73,
+      "block": 24,
+      "start": 425.96,
+      "end": 430.64,
+      "text": "In October 2026 the companies announced a rollout in two more states."
+    },
+    {
+      "i": 74,
+      "block": 25,
+      "start": 431.16,
+      "end": 433.24,
+      "text": "Something else matters more for my thesis."
+    },
+    {
+      "i": 75,
+      "block": 25,
+      "start": 433.92,
+      "end": 439.64,
+      "text": "Agility writes that Digit first learns new tasks from demonstrations in which a person guides it remotely."
+    },
+    {
+      "i": 76,
+      "block": 25,
+      "start": 440.3,
+      "end": 442.84,
+      "text": "Only then come training and simulation."
+    },
+    {
+      "i": 77,
+      "block": 25,
+      "start": 443.76,
+      "end": 445.26,
+      "text": "People are still teaching Digit."
+    },
+    {
+      "i": 78,
+      "block": 26,
+      "start": 446.08,
+      "end": 448.54,
+      "text": "The wider picture depends on the machine’s body."
+    },
+    {
+      "i": 79,
+      "block": 26,
+      "start": 449.18,
+      "end": 455.44,
+      "text": "Vehicles, drones and warehouse robots work at large scale, driverless trucks are only starting."
+    },
+    {
+      "i": 80,
+      "block": 26,
+      "start": 456.14,
+      "end": 461.26,
+      "text": "Humanoids, robots with a human shape, are so far narrow deployments."
+    },
+    {
+      "i": 81,
+      "block": 26,
+      "start": 462.2,
+      "end": 471.12,
+      "text": "The International Federation of Robotics (IFR) writes in its 2026 report that most of them are still prototypes or pilots."
+    },
+    {
+      "i": 82,
+      "block": 26,
+      "start": 471.88,
+      "end": 477.8,
+      "text": "The numbers on the cards below come from the companies’ own announcements, and I found no independent confirmation of them."
+    },
+    {
+      "i": 83,
+      "block": 27,
+      "start": 478.72,
+      "end": 483.94,
+      "text": "Forecasts about work are more cautious than the headlines suggest, and they measure different things."
+    },
+    {
+      "i": 84,
+      "block": 27,
+      "start": 484.64,
+      "end": 501.84,
+      "text": "The World Economic Forum surveyed more than a thousand large companies between May and September 2024. From their answers and data from the International Labour Organization, the WEF estimates that by 2030, 170 million jobs will be created and 92 million will disappear."
+    },
+    {
+      "i": 85,
+      "block": 27,
+      "start": 502.5,
+      "end": 504.94,
+      "text": "The balance: 78 million more."
+    },
+    {
+      "i": 86,
+      "block": 28,
+      "start": 505.6,
+      "end": 516.059,
+      "text": "In its chapter on the jobs outlook the report names robotics and autonomous systems as the trend that will take away the most on net: about 5 million jobs across various occupations."
+    },
+    {
+      "i": 87,
+      "block": 28,
+      "start": 516.679,
+      "end": 521.539,
+      "text": "That is an estimate for the whole economy, not a count of positions in the robotics industry."
+    },
+    {
+      "i": 88,
+      "block": 29,
+      "start": 522.38,
+      "end": 527.9,
+      "text": "Two other analyses measure something else: McKinsey and the Polish Economic Institute."
+    },
+    {
+      "i": 89,
+      "block": 30,
+      "start": 528.58,
+      "end": 530.82,
+      "text": "Supervising is not yet teaching machines."
+    },
+    {
+      "i": 90,
+      "block": 30,
+      "start": 531.32,
+      "end": 540.4,
+      "text": "The PIE analysis rests on conversations with company managers, and the WEF estimate covers the whole economy, so both can be true."
+    },
+    {
+      "i": 91,
+      "block": 30,
+      "start": 540.96,
+      "end": 549.12,
+      "text": "What it means for my thesis: none of the three measures what I am asking about, namely how many people will teach machines and how they will learn to do it."
+    },
+    {
+      "i": 92,
+      "block": 31,
+      "start": 549.46,
+      "end": 551.28,
+      "text": "A machine already carries the tote."
+    },
+    {
+      "i": 93,
+      "block": 31,
+      "start": 552.12,
+      "end": 556.78,
+      "text": "Who will know how to teach it the next task, and how will they get the experience it takes?"
+    },
+    {
+      "i": 94,
+      "block": 31,
+      "start": 557.6,
+      "end": 563.38,
+      "text": "The numbers lead to three questions: about scale, about pace and about the entry rung."
+    },
+    {
+      "i": 95,
+      "block": 31,
+      "start": 564.1,
+      "end": 565.42,
+      "text": "None has an answer today."
+    },
+    {
+      "i": 96,
+      "block": 31,
+      "start": 566.36,
+      "end": 574.2,
+      "text": "On the first I only have a guess, with no source: one operator can watch many machines, so there may not be many jobs."
+    },
+    {
+      "i": 97,
+      "block": 31,
+      "start": 574.64,
+      "end": 577.62,
+      "text": "On the second I rely on a report by Allianz Research."
+    },
+    {
+      "i": 98,
+      "block": 32,
+      "start": 578.28,
+      "end": 579.26,
+      "text": "Who will survive"
+    },
+    {
+      "i": 99,
+      "block": 33,
+      "start": 579.5,
+      "end": 585.82,
+      "text": "Now a forecast of my own: those who survive will be those who give up the ambition to do their work by themselves."
+    },
+    {
+      "i": 100,
+      "block": 33,
+      "start": 586.28,
+      "end": 596.78,
+      "text": "They will delegate it to agents instead, and shape their material indirectly, through agents, both in the digital world and in the real one, that is, through Embodied AI."
+    },
+    {
+      "i": 101,
+      "block": 33,
+      "start": 597.86,
+      "end": 602.84,
+      "text": "What we give up is not the craft, only the ambition to do everything with our own hands."
+    },
+    {
+      "i": 102,
+      "block": 33,
+      "start": 603.76,
+      "end": 607.86,
+      "text": "The craft is needed to judge what to teach and whether the machine does it well."
+    },
+    {
+      "i": 103,
+      "block": 34,
+      "start": 608.52,
+      "end": 613.26,
+      "text": "This is a bet, not a finding, and it does not close any of the three questions."
+    },
+    {
+      "i": 104,
+      "block": 34,
+      "start": 614.28,
+      "end": 620.42,
+      "text": "The third one leads back to the machine carrying totes in the warehouse: who will know how to teach it the next task."
+    },
+    {
+      "i": 105,
+      "block": 35,
+      "start": 621.18,
+      "end": 625.64,
+      "text": "This change will also reach people who neither design nor program anything today."
+    },
+    {
+      "i": 106,
+      "block": 35,
+      "start": 626.26,
+      "end": 634.06,
+      "text": "The warehouse worker, the driver and the line worker will have to decide whether to keep doing the work or to learn to direct machines."
+    },
+    {
+      "i": 107,
+      "block": 35,
+      "start": 634.76,
+      "end": 643.54,
+      "text": "That is why these three questions must be answered by the people who decide about schools, training and employment rules, not by the author of one blog."
+    },
+    {
+      "i": 108,
+      "block": 36,
+      "start": 644.5,
+      "end": 645.48,
+      "text": "A world without film"
+    },
+    {
+      "i": 109,
+      "block": 37,
+      "start": 645.52,
+      "end": 648.08,
+      "text": "Imagination and courage are not everything."
+    },
+    {
+      "i": 110,
+      "block": 37,
+      "start": 648.76,
+      "end": 654.4,
+      "text": "Whoever is to teach a machine must know the craft well enough to judge its result and to teach a successor."
+    },
+    {
+      "i": 111,
+      "block": 37,
+      "start": 655.18,
+      "end": 659.74,
+      "text": "Without that, imagination has nothing to check whether the machine did what was needed."
+    },
+    {
+      "i": 112,
+      "block": 38,
+      "start": 660.42,
+      "end": 661.56,
+      "text": "I go back to the beginning."
+    },
+    {
+      "i": 113,
+      "block": 38,
+      "start": 662.26,
+      "end": 667.2,
+      "text": "I had to imagine a world without film production in its current form just to know what to prepare for."
+    },
+    {
+      "i": 114,
+      "block": 38,
+      "start": 667.92,
+      "end": 674.46,
+      "text": "It will be similar with robots: they will be taught by whoever imagines what they should do in a world that does not exist yet."
+    },
+    {
+      "i": 115,
+      "block": 38,
+      "start": 675.26,
+      "end": 679.04,
+      "text": "Imagination and courage, then, are the skills of a teacher of machines."
+    },
+    {
+      "i": 116,
+      "block": 39,
+      "start": 679.66,
+      "end": 682.06,
+      "text": "I do not know how many jobs will come out of this."
+    },
+    {
+      "i": 117,
+      "block": 39,
+      "start": 682.72,
+      "end": 687.28,
+      "text": "I do know that who benefits from this change will be decided by what we start teaching."
+    },
+    {
+      "i": 118,
+      "block": 39,
+      "start": 687.86,
+      "end": 696.5,
+      "text": "It takes courage to hand the execution to a machine and to take responsibility for what we teach it, without losing the craft that lets us judge its work."
+    }
+  ]
+}
