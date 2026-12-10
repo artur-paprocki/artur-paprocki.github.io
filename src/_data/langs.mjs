@@ -83,6 +83,18 @@ const by = {
       subscribeBody:
         "Bez spamu — tylko kolejny esej, prosto do skrzynki. Po polsku lub po angielsku, jak wolisz.",
       subscribeCta: "Subskrybuj newsletter",
+      game: {
+        alt: "Pomarańczowe ramię robota nad stołem z kubkiem i kostką. Niebieska linia pokazuje ślad, który ramię zapamiętało.",
+        caption: "Zabawka, nie model. Ramię na ekranie zapamiętuje Twój ślad i go powtarza. Prawdziwe uczenie wymaga kamery i wielu pokazów.",
+        try: "Spróbuj", exit: "Wyjdź", again: "Jeszcze raz",
+        s1: "1 Pokaż", s2: "2 Patrz", s3: "3 Nowy cel",
+        hShow: "Przeciągnij: poprowadź chwytak do kubka.",
+        hKey: "Strzałkami prowadź chwytak do kubka, potem naciśnij Enter.",
+        hMiss: "Chwytak nie dotarł do kubka. Spróbuj jeszcze raz.",
+        hWatch: "Patrz: ramię samo powtarza Twój ślad.",
+        hNew: "Kubek stoi gdzie indziej. Ramię go nie widzi, tylko przelicza ślad.",
+        hDone: "Gotowe. To przeliczenie zapisanej linii, nie rozumienie.",
+      },
     },
     // Etykiety warstwy dla agentów (/llms.txt). `version` nazywa wersję
     // w INNYM języku słowami tej sekcji, więc jest to macierz, nie jedna nazwa.
@@ -128,6 +140,18 @@ const by = {
       subscribeBody:
         "No spam — just the next essay, straight to your inbox. In Polish or English, your choice.",
       subscribeCta: "Subscribe to the newsletter",
+      game: {
+        alt: "An orange robot arm above a table with a mug and a block. A blue line shows the trail the arm remembered.",
+        caption: "A toy, not a model. The arm on screen remembers your trail and repeats it. Real learning takes a camera and many demonstrations.",
+        try: "Try it", exit: "Exit", again: "Again",
+        s1: "1 Show", s2: "2 Watch", s3: "3 New goal",
+        hShow: "Drag to guide the gripper to the mug.",
+        hKey: "Use the arrow keys to guide the gripper to the mug, then press Enter.",
+        hMiss: "The gripper did not reach the mug. Try again.",
+        hWatch: "Watch: the arm repeats your trail on its own.",
+        hNew: "The mug is elsewhere. The arm cannot see it, it only recomputes the trail.",
+        hDone: "Done. This is a recomputed line, not understanding.",
+      },
     },
     llms: {
       heading: "Essays (in English)",
@@ -183,6 +207,18 @@ const by = {
       // obiecywać czytelnikowi ZH tekst, którego nie dostanie.
       subscribeBody: "没有垃圾邮件——只有下一篇文章，直接送到你的邮箱。目前仅有波兰语和英语版本。",
       subscribeCta: "订阅邮件通讯",
+      game: {
+        alt: "一只橙色机械臂悬在放有杯子和方块的桌面上方。一条蓝线显示机械臂记住的轨迹。",
+        caption: "这是玩具，不是模型。屏幕上的机械臂记住你的轨迹并重复它。真正的学习需要摄像头和大量示范。",
+        try: "试一试", exit: "退出", again: "再来一次",
+        s1: "1 示范", s2: "2 观看", s3: "3 新目标",
+        hShow: "拖动，把夹爪引向杯子。",
+        hKey: "用方向键把夹爪引向杯子，然后按回车。",
+        hMiss: "夹爪没有碰到杯子。再试一次。",
+        hWatch: "观看：机械臂自己重复你的轨迹。",
+        hNew: "杯子换了位置。机械臂看不到它，只是重新换算轨迹。",
+        hDone: "完成。这是对记录线条的重新换算，不是理解。",
+      },
     },
     llms: {
       heading: "文章（中文）",

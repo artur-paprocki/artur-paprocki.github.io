@@ -1,0 +1,18 @@
+{%- comment -%}Gra w teleoperację (Tippett, pozycja 13 katalogu ruchu). Wstaw w esej w miejscu znacznika [element: E9 …]: {% include "components/gra-teleop.liquid" %}. Eseje (.md) renderuje Liquid. Teksty idą z rejestru języków (ui.game.*); esej może nadpisać opis i podpis polami strony gameAlt / gameCaption. Znaczniki w jednym ciągu, bez pustych linii: markdown nie może przerwać bloku HTML.{%- endcomment -%}
+{%- assign G = langs.by[lang].ui.game -%}
+{%- if gameAlt -%}{%- assign gameAltText = gameAlt -%}{%- else -%}{%- assign gameAltText = G.alt -%}{%- endif -%}
+{%- if gameCaption -%}{%- assign gameCaptionText = gameCaption -%}{%- else -%}{%- assign gameCaptionText = G.caption -%}{%- endif -%}
+<link rel="stylesheet" href="/css/gra.css">
+<figure class="still-ill gra" data-gra="teleop" data-alt="{{ gameAltText | escape }}" data-h-show="{{ G.hShow | escape }}" data-h-key="{{ G.hKey | escape }}" data-h-miss="{{ G.hMiss | escape }}" data-h-watch="{{ G.hWatch | escape }}" data-h-new="{{ G.hNew | escape }}" data-h-done="{{ G.hDone | escape }}">
+<div class="gra-stage">
+<span class="only-light">{% img "src/assets/stills/gra-teleop-jasny.jpg", gameAltText %}</span>
+<span class="only-dark">{% img "src/assets/stills/gra-teleop-ciemny.jpg", gameAltText %}</span>
+<div class="gra-ui">
+<div class="gra-hint" role="status" aria-live="polite" hidden></div>
+<ol class="gra-steps"><li data-gra-step>{{ G.s1 }}</li><li data-gra-step>{{ G.s2 }}</li><li data-gra-step>{{ G.s3 }}</li></ol>
+<div class="gra-actions"><button type="button" class="btn" data-gra-again hidden>{{ G.again }}</button><button type="button" class="btn" data-gra-try>{{ G.try }}</button><button type="button" class="btn" data-gra-exit hidden>{{ G.exit }}</button></div>
+</div>
+</div>
+<figcaption>{{ gameCaptionText }}</figcaption>
+<script type="module" src="/js/gra.mjs"></script>
+</figure>

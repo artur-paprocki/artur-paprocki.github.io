@@ -4,6 +4,7 @@ import { dateFilters } from "./lib/dates.mjs";
 import { faviconPlugin } from "./lib/favicon.mjs";
 import { cjkFontsPlugin } from "./lib/fonts-cjk.mjs";
 import { readingSyncTransform } from "./lib/reading-sync.mjs";
+import { typografiaPlTransform } from "./lib/typografia-pl.mjs";
 import { agentTextPlugin } from "./lib/agent-text.mjs";
 import langs from "./src/_data/langs.mjs";
 
@@ -82,6 +83,9 @@ export default function (eleventyConfig) {
   // Czytanie synchroniczne: zdania + czasy pieczone w HTML (spec 0051).
   // Bez pliku <slug>-<lang>.sync.json strona wychodzi z buildu nietknieta.
   readingSyncTransform(eleventyConfig);
+  // Twarde spacje po jednoliterowych słowach i przy liczbach (skill `sklad`).
+  // Po reading-sync: dopasowanie zdań ma widzieć zwykłe spacje.
+  typografiaPlTransform(eleventyConfig);
   // Warstwa dla agentów AI: filtr `agentMarkdown` (bliźniaki index.md
   // i llms-full.txt czytają z niego czysty tekst źródła).
   agentTextPlugin(eleventyConfig);
