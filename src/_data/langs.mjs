@@ -81,7 +81,7 @@ const by = {
       transcript: "Transkrypcja z czasami",
       subscribeTitle: "Nowe eseje co dwa tygodnie",
       subscribeBody:
-        "Bez spamu — tylko kolejny esej, prosto do skrzynki. Po polsku lub po angielsku, jak wolisz.",
+        "Bez spamu — tylko kolejny esej, prosto do skrzynki.",
       subscribeCta: "Subskrybuj newsletter",
       game: {
         alt: "Pomarańczowe ramię robota nad stołem z kubkiem i kostką. Niebieska linia pokazuje ślad, który ramię zapamiętało.",
@@ -138,7 +138,7 @@ const by = {
       transcript: "Timestamped transcript",
       subscribeTitle: "New essays every two weeks",
       subscribeBody:
-        "No spam — just the next essay, straight to your inbox. In Polish or English, your choice.",
+        "No spam — just the next essay, straight to your inbox.",
       subscribeCta: "Subscribe to the newsletter",
       game: {
         alt: "An orange robot arm above a table with a mug and a block. A blue line shows the trail the arm remembered.",
