@@ -11,9 +11,9 @@ export default {
   notesLabel: "Na marginesie",
   links: {
     linkedin: "https://www.linkedin.com/in/arturpaprocki",
-    // Empty until the Substack account exists — templates hide the
-    // subscribe box and footer link while this is falsy.
-    substack: "",
+    // Newsletter (enabled 2026-12-13). An empty string hides the
+    // subscribe box and footer link.
+    substack: "https://arturpaprocki.substack.com",
     email: "contact@arturpaprocki.com",
   },
 };
